@@ -74,6 +74,13 @@ def load() -> tuple[list[dict], list[str]]:
     return trips, errors
 
 
+def link(breeder) -> str:
+    b = str(breeder or "")
+    if b.startswith("gumtree-"):
+        return f'<a href="https://www.gumtree.com.au/web/listing/dogs-puppies/{esc(b[8:])}">Gumtree ad</a>'
+    return esc(b)
+
+
 def route(t: dict) -> list[str]:
     stops: list[str] = []
     for d in t.get("days", []):
@@ -113,10 +120,11 @@ def render_trip(t: dict) -> str:
         views = ""
     else:
         rows = "".join(
-            f'<tr><td>{esc(x.get("breeder"))}</td><td>{esc(x.get("town"))}</td>'
-            f'<td>{esc(day_label((x.get("slot") or {}).get("date")))}</td><td>{esc(x.get("status"))}</td></tr>'
+            f'<tr><td><b>{esc(day_label((x.get("slot") or {}).get("date")))}</b><br>{esc((x.get("slot") or {}).get("time") or "")}</td>'
+            f'<td><b>{esc(x.get("town"))}</b><p class="adv">{esc(x.get("detour"))}</p></td>'
+            f'<td>{link(x.get("breeder"))}</td><td>{esc(str(x.get("status", "")).replace("_", " ").capitalize())}</td></tr>'
             for x in v.get("viewings", []) or [])
-        body = (f'<table class="stack"><thead><tr><th>Breeder</th><th>Town</th><th>Slot</th><th>Status</th></tr></thead>'
+        body = (f'<table class="stack"><thead><tr><th>When</th><th>Where</th><th>Listing</th><th>Status</th></tr></thead>'
                 f'<tbody>{rows}</tbody></table>') if rows else (
             '<p class="empty">No viewings yet. They are scheduled here as soon as the puppy list is in the trip folder: '
             'Claude groups them by the route, drafts each message for you to send, and tracks the replies.</p>')
@@ -166,7 +174,7 @@ thead th{font-size:13px;color:var(--mut);font-weight:600}
 .pill{display:inline-block;padding:2px 10px;border:2px solid var(--ink);font-size:13px;font-weight:700;white-space:nowrap}
 .pill.to_book,.pill.to_confirm{background:var(--red);border-color:var(--red);color:#fff}
 .adv{margin:6px 0 0;color:var(--mut);font-size:15px}.empty{padding:16px;background:var(--soft)}
-.scroll{overflow-x:auto}footer{color:var(--mut);font-size:13px}
+.scroll{overflow-x:auto}a{color:inherit;text-decoration-color:var(--red);text-decoration-thickness:2px}footer{color:var(--mut);font-size:13px}
 @media(max-width:600px){table{font-size:14px}.days th{width:5.5em}.days .n{font-size:30px}.days .m{white-space:normal}.wait li{grid-template-columns:1fr;gap:2px}
 .stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}
 .stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut)}.stack td:empty{display:none}}

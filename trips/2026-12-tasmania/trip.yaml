@@ -7,7 +7,7 @@ companions:
   - { name: Katrina and Jake, role: "join in Hobart from 21 Dec" }
 vehicle: volvo               # vehicle-harness id
 pets:
-  milky: { arrangement: "stays with friends while we fly", with: null, where: null, from: null, until: null }
+  milky: { arrangement: "stays with Elena and Drahos while we fly", with: Elena and Drahos, where: Tallangatta, from: 2026-12-18, until: 2026-12-26, source: gordon }
   lani: { arrangement: "puppy to view on the way down (15 to 18 Dec) and collect on the way home (26 Dec on)", selection: "pet-harness selection/breeders.yaml" }
 start: 2026-12-13
 end: null                    # home to Tascott; depends on the return legs
@@ -28,17 +28,17 @@ days:
     plan: "With Pia and Anders."
   - date: 2026-12-15
     where: Mollymook to Tallangatta
-    plan: "Drive inland (about 520 km, 6 h, via Kings Highway, Canberra and the Hume). Puppy viewings on the way where they fit. Stay with Elena and Drahos."
+    plan: "Drive inland (about 520 km, 6 h, via Braidwood, Canberra and the Hume). Puppy viewing in Canberra around midday; Goulburn too if we go via Tarago (adds about 1 h). Stay with Elena and Drahos."
     travel: drive
   - date: 2026-12-16
     where: Tallangatta, and puppy viewings
-    plan: "Puppy viewings within reach of Tallangatta (schedule set once the list arrives)."
+    plan: "Puppy viewing at Chiltern (about 50 min away)."
   - date: 2026-12-17
     where: Tallangatta, and puppy viewings
-    plan: "Puppy viewings; confirm the chosen puppy and the pickup date with the owner."
+    plan: "Puppy viewing at Wangaratta (or on the way on the 18th). Decide on the puppy and agree the pickup date with the owner."
   - date: 2026-12-18
     where: Tallangatta to Melbourne Airport, fly to Launceston
-    plan: "Leave Milky with the minders. Leave Tallangatta by about 14:00 (about 310 km, 3.5 h). Park at the airport. Meet Ian and Hilary at T3 by 20:20. VA1380 21:20, arrive Launceston 22:30. Taxi or Uber to the townhouse, about 15 min."
+    plan: "Leave Milky with the minders. Leave Tallangatta by about 12:00 if viewing at Thomastown (16:00 to 17:30, 20 min from the airport), otherwise by 14:00 (about 310 km, 3.5 h). Park at the airport. Meet Ian and Hilary at T3 by 20:20. VA1380 21:20, arrive Launceston 22:30. Taxi or Uber to the townhouse, about 15 min."
     travel: [drive, fly]
   - { date: 2026-12-19, where: Launceston, plan: "Launceston." }
   - { date: 2026-12-20, where: Launceston, plan: "Ian collects the rental car (Mitsubishi Outlander) at Launceston Airport, 09:30. The itinerary's layout puts this on Sun 20 or Mon 21 Dec: check with Ian." }
@@ -61,6 +61,9 @@ days:
     plan: "Leave 07:30 for Launceston Airport (about 1 h 40 min). Ian returns the car 09:30. VA1367 11:30, arrive Melbourne T3 12:40. Collect the car and drive to Tallangatta (about 3.5 h) for Milky and, if chosen, the puppy."
     travel: [drive, fly, drive]
   - date: null
+    where: Tallangatta
+    plan: "One or two nights with Elena and Drahos; collect Milky. Pick up the puppy 27 to 29 Dec (Chiltern, Wangaratta, Canberra and Goulburn are all on or near the Hume home)."
+  - date: null
     where: Tallangatta to Tascott
     plan: "About 680 km, 7.5 h on the Hume and M1. One long day or two with an overnight stop: to decide."
     travel: drive
@@ -72,7 +75,7 @@ stays:
   - { from: 2026-12-21, to: 2026-12-23, place: Hobart (Lenah Valley), kind: airbnb, booked_by: ian, status: booked, confirmation: itinerary }
   - { from: 2026-12-23, to: 2026-12-25, place: Bicheno, kind: airbnb, name: Wave Song, booked_by: ian, status: booked, confirmation: itinerary }
   - { from: 2026-12-25, to: 2026-12-26, place: Four Mile Creek, kind: friends, host: Chloe (Jake's sister), status: arranged }
-  - { from: 2026-12-26, to: null, place: Tallangatta, kind: friends, host: Elena and Drahos, status: to_confirm }
+  - { from: 2026-12-26, to: null, place: Tallangatta, kind: friends, host: Elena and Drahos, status: to_confirm, note: "one or two nights" }
 
 # Bookings: what is held, by whom, and where the confirmation lives. References and eTicket
 # numbers stay in the source document or email, never in this file.
@@ -97,14 +100,15 @@ bookings:
     status: to_book
     booked_by: null
     source: null
-    advice: "Book online before you leave home: it is much cheaper than the gate rate, and Christmas week fills. Value car parks are the cheapest on-airport choice, with a free bus every 15 minutes, 24 hours, to the T4 stop and a short walk to T3. A terminal car park is a walk to T3 and costs more, but saves the bus at 20:00 with bags and again on the way out."
+    advice: "Book online before you leave home: it is much cheaper than the gate rate, and Christmas week fills. Value car parks are the cheapest on-airport choice, with a free bus every 15 minutes, 24 hours, to the T4 stop and a short walk to T3. A terminal car park is a walk to T3 and costs more, but saves the bus at 20:00 with bags and again on the way out. Off-airport compared: Andrews Airport Parking, Westmeadows (5 km away, on-demand shuttle about 6 min, open 24 h) quotes about $120 outdoor or $165 undercover for 8 days, prices dynamic (checked 2026-12-12). Check the official Value price for your exact times at parking.melbourneairport.com.au: if it is within about $20 of Andrews, take Value (no third party, bus every 15 min)."
 
 open:
   - { id: flight-date, ask: "Gordon wrote 19 Dec; Ian's itinerary says the flight is Fri 18 Dec. Confirm.", waiting_on: gordon }
   - { id: airport-parking, ask: "Book Melbourne Airport parking, 18 Dec about 18:00 to 26 Dec about 13:30.", waiting_on: gordon, urgent: true }
-  - { id: milky-minders, ask: "Who minds Milky from 18 to 26 Dec, and where?", waiting_on: gordon }
-  - { id: mollymook-confirmation, ask: "Forward the Mollymook Airbnb confirmation, or save it to the trip folder.", waiting_on: gordon }
-  - { id: puppy-list, ask: "Put the puppy list in the trip folder; viewings are scheduled from it.", waiting_on: gordon }
+  - { id: mollymook-confirmation, ask: "Forward the Mollymook Airbnb confirmation, or save it to the trip folder.", waiting_on: gordon, note: "Gordon is forwarding it" }
+  - { id: puppy-messages, ask: "Send the six viewing messages on Gumtree (drafts in messages/), and tell Claude the replies.", waiting_on: gordon, urgent: true }
+  - { id: puppy-list-copy, ask: "Copy oodle-puppy-shortlist.md from Downloads into the trip folder, so the original is kept.", waiting_on: gordon }
+  - { id: airbnb-mail, ask: "Gmail filter: forward Airbnb mail from the personal Gmail to gordon@ventureharness.com, so Claude sees every booking.", waiting_on: gordon }
   - { id: rental-pickup-day, ask: "Is the rental car collected on Sun 20 or Mon 21 Dec?", waiting_on: gordon, note: "ask Ian" }
-  - { id: return-legs, ask: "How many days for Melbourne to Tascott, and where to stop overnight?", waiting_on: gordon }
+  - { id: return-legs, ask: "Return is open: one or two nights at Tallangatta, puppy pickup 27 to 29 Dec, then home. Overnight stop on the way home, or one long day?", waiting_on: gordon }
   - { id: volvo-check, ask: "Volvo pre-trip check (vehicle-harness vehicles/volvo/checks/2026-12-tasmania.md). No ferry now: the car is parked at the airport.", waiting_on: gordon }

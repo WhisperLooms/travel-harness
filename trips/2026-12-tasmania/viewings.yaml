@@ -1,21 +1,87 @@
 # Puppy viewings on this trip: when and where, and the messages that arrange them.
 # Who the breeders are, their checks and the choice live in pet-harness (selection/breeders.yaml,
 # selection/visits/). Rows here point to a breeder by its pet-harness id; nothing about the
-# breeder is copied here.
+# breeder is copied here beyond the town needed to plan the drive.
 #
 # window_down: view and confirm on the way to Melbourne. window_back: collect on the way home.
 window_down: { from: 2026-12-15, to: 2026-12-18, base: Tallangatta }
-window_back: { from: 2026-12-26, to: null, base: Tallangatta }
-source_list: null            # the puppy list in the trip folder, once Gordon adds it
+window_back: { from: 2026-12-26, to: null, base: Tallangatta, note: "pickup 27 to 29 Dec; one or two nights in Tallangatta, return date open" }
+source_list: { kind: gordon, title: "oodle-puppy-shortlist.md v2 (Gumtree search, 12 Dec 2026)", where: "Gordon's Downloads; to copy into the trip folder" }
+rule: "No more than about 1 hour off the route or from Tallangatta (Gordon, 2026-12-12)"
 updated: 2026-12-12
 
-# status: to_contact | message_drafted | message_sent | slot_offered | booked | viewed | chosen | declined | collected
-viewings: []
-#  - breeder: gumtree-1345505543   # pet-harness id
-#    town: null
-#    detour_km: null                # extra driving against the direct route
-#    slot: { date: null, time: null }
-#    status: to_contact
-#    message: messages/2026-12-13-gumtree-1345505543.md
-#    pickup: { date: null, time: null }
-#    waiting_on: gordon
+# Every main pick is also on the Hume on the way home, so the pickup (27 to 29 Dec) needs no extra detour.
+# Drive times are estimates from the shortlist, not checked on a map.
+viewings:
+  - breeder: gumtree-1346181079        # shortlist #1, the best fit
+    town: Canberra ACT
+    leg: Mollymook to Tallangatta
+    detour: "on the route via Braidwood and Canberra"
+    slot: { date: 2026-12-15, time: "around midday" }
+    pickup_on_way_home: "Canberra is about 40 min off the Hume at Yass"
+    status: message_drafted
+    message: messages/2026-12-12-gumtree-1346181079.md
+    waiting_on: gordon
+  - breeder: gumtree-1345698316        # #11
+    town: Goulburn NSW
+    leg: Mollymook to Tallangatta
+    detour: "only if we go via Tarago and Goulburn, then the Federal Highway to Canberra (adds about 1 h to a long day)"
+    slot: { date: 2026-12-15, time: "late morning" }
+    pickup_on_way_home: "on the Hume"
+    status: message_drafted
+    message: messages/2026-12-12-gumtree-1345698316.md
+    waiting_on: gordon
+  - breeder: gumtree-1346084056        # #10
+    town: Goulburn NSW
+    leg: Mollymook to Tallangatta
+    detour: "same Goulburn stop as #11"
+    slot: { date: 2026-12-15, time: "late morning" }
+    pickup_on_way_home: "on the Hume"
+    status: message_drafted
+    message: messages/2026-12-12-gumtree-1346084056.md
+    waiting_on: gordon
+  - breeder: gumtree-1346127313        # #13
+    town: Chiltern VIC
+    leg: from Tallangatta
+    detour: "about 50 min from Tallangatta"
+    slot: { date: 2026-12-16, time: null }
+    pickup_on_way_home: "near the Hume, about 50 min from Tallangatta"
+    status: message_drafted
+    message: messages/2026-12-12-gumtree-1346127313.md
+    waiting_on: gordon
+  - breeder: gumtree-1343988379        # #14
+    town: Wangaratta VIC
+    leg: Tallangatta to Melbourne Airport
+    detour: "on the Hume, so no detour on 18 Dec; or a day trip on 17 Dec"
+    slot: { date: 2026-12-17, time: null }
+    pickup_on_way_home: "only if we go back to Tallangatta via the Hume (we do)"
+    status: message_drafted
+    message: messages/2026-12-12-gumtree-1343988379.md
+    waiting_on: gordon
+  - breeder: gumtree-1345614476        # #4
+    town: Thomastown VIC
+    leg: Tallangatta to Melbourne Airport
+    detour: "just off the Hume, about 20 min from the airport"
+    slot: { date: 2026-12-18, time: "16:00 to 17:30" }
+    pickup_on_way_home: "26 Dec straight after landing (12:40), on the way north"
+    status: message_drafted
+    message: messages/2026-12-12-gumtree-1345614476.md
+    waiting_on: gordon
+  - breeder: gumtree-1345828313        # #6, optional
+    town: Gordon NSW
+    leg: Tascott to Mollymook, 13 Dec
+    detour: "on the way through Sydney; optional, a day before the viewing window"
+    slot: { date: 2026-12-13, time: null }
+    pickup_on_way_home: "no: Sydney is off the Hume route home"
+    status: to_contact
+    message: null
+    waiting_on: gordon
+  - breeder: gumtree-1346097008        # #7, optional
+    town: Shellharbour NSW
+    leg: Tascott to Mollymook, 13 Dec
+    detour: "on the coast road; optional; a private rehome with no parent information"
+    slot: { date: 2026-12-13, time: null }
+    pickup_on_way_home: "no"
+    status: to_contact
+    message: null
+    waiting_on: gordon
