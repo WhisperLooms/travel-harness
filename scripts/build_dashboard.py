@@ -81,6 +81,75 @@ def link(breeder) -> str:
     return esc(b)
 
 
+COATS = ["#e8a46b", "#7a4a2e", "#f1d6a8", "#b5651d", "#3b2a20", "#d98b5f", "#c9a27a", "#8c5a3c", "#f0c48a"]
+FIT = {"ok": ("Right size", "ok"), "over": ("May be over 20 kg", "warn"), "under": ("May be under 10 kg", "warn"),
+       "ask": ("Size to ask", "ask")}
+STAGE = {"to_contact": "Not contacted", "message_drafted": "Message ready to send", "message_sent": "Message sent",
+         "slot_offered": "Time offered", "booked": "Viewing booked", "viewed": "Seen", "chosen": "Chosen!",
+         "declined": "Not for us", "collected": "Home with us"}
+
+
+def pup_svg(color: str) -> str:
+    return (f'<svg viewBox="0 0 120 100" aria-hidden="true"><ellipse cx="60" cy="96" rx="40" ry="4" fill="#0002"/>'
+            f'<path d="M22 30c-12 6-14 34-2 44 6 4 12-6 12-18" fill="{color}" filter="brightness(.8)"/>'
+            f'<path d="M98 30c12 6 14 34 2 44-6 4-12-6-12-18" fill="{color}" filter="brightness(.8)"/>'
+            f'<circle cx="60" cy="52" r="34" fill="{color}"/><circle cx="44" cy="28" r="12" fill="{color}"/>'
+            f'<circle cx="60" cy="22" r="13" fill="{color}"/><circle cx="76" cy="28" r="12" fill="{color}"/>'
+            f'<ellipse cx="60" cy="66" rx="18" ry="13" fill="#fff6" /><circle cx="47" cy="50" r="4.5" fill="#1b120c"/>'
+            f'<circle cx="73" cy="50" r="4.5" fill="#1b120c"/><circle cx="48.5" cy="48.5" r="1.4" fill="#fff"/>'
+            f'<circle cx="74.5" cy="48.5" r="1.4" fill="#fff"/><ellipse cx="60" cy="62" rx="6" ry="4.5" fill="#1b120c"/>'
+            f'<path d="M54 70q6 6 12 0" stroke="#1b120c" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>')
+
+
+def render_viewings(v) -> str:
+    if v is None:
+        return ""
+    vs = v.get("viewings", []) or []
+    if not vs:
+        return ('<section class="pups band"><h2>Puppy viewings</h2><p class="empty">No viewings yet. They are scheduled '
+                'here once the puppy list is in the trip folder.</p></section>')
+    color = {x["breeder"]: COATS[i % len(COATS)] for i, x in enumerate(vs)}
+    days = sorted({str(s["date"]) for x in vs for s in (x.get("slot"), x.get("slot_b")) if s and s.get("date")})
+    plans = v.get("plans") or {"a": {"name": "Plan"}}
+    chosen = v.get("chosen_plan")
+    strip = ""
+    for key, plan in plans.items():
+        slot_key = "slot" if key == "a" else f"slot_{key}"
+        cells = ""
+        for d in days:
+            here = [x for x in vs if (x.get(slot_key) or {}).get("date") and str(x[slot_key]["date"]) == d]
+            dots = "".join(
+                f'<span class="dot{" opt" if x[slot_key].get("optional") else ""}" style="--c:{color[x["breeder"]]}" '
+                f'title="{esc(x.get("town"))}">{esc(str(x.get("town")).split(" ")[0])}</span>' for x in here)
+            cells += f'<div class="cell"><b>{esc(day_label(d))}</b>{dots or "<i>No viewing</i>"}</div>'
+        tag = " (chosen)" if chosen == key else ""
+        strip += (f'<div class="plan{" on" if chosen == key else ""}"><h3>{esc(plan["name"])}{tag}</h3>'
+                  f'<p>{esc(plan.get("summary", ""))}</p><div class="cells">{cells}</div></div>')
+    cards = ""
+    for x in vs:
+        fit_label, fit_cls = FIT.get(x.get("size_fit"), ("Size to ask", "ask"))
+        dna = {True: ("Parents DNA tested", "ok"), False: ("No DNA testing", "warn")}.get(x.get("dna"), ("DNA to ask", "ask"))
+        a, b = x.get("slot") or {}, x.get("slot_b") or {}
+        when = (f'{day_label(a.get("date"))}{" " + str(a.get("time")) if a.get("time") else ""}' if a else "Plan B only")
+        if b and a and b.get("date") != a.get("date"):
+            when += f' · plan B: {day_label(b.get("date"))}'
+        chips = (f'<span class="chip {fit_cls}">{esc(x.get("size"))}: {esc(fit_label)}</span>'
+                 f'<span class="chip {dna[1]}">{esc(dna[0])}</span>'
+                 + (f'<span class="chip ok">{esc(x["coat"])}</span>' if x.get("coat") else '<span class="chip ask">Coat to ask</span>'))
+        ready = x.get("ready")
+        ready_txt = "Ready now" if str(ready) == "now" else f"Ready {day_label(ready)}" if ready else ""
+        cards += f"""<article class="pup{' best' if x.get('best_fit') else ''}" style="--c:{color[x['breeder']]}">
+<div class="face">{pup_svg(color[x['breeder']])}{'<span class="ribbon">Best fit</span>' if x.get('best_fit') else ''}</div>
+<div class="info"><p class="when">{esc(when)}</p><h3>{esc(x.get('name') + ', ' if x.get('name') else '')}{esc(x.get('breed'))}</h3>
+<p class="town">{esc(x.get('town'))} · ${esc(f"{x['price_aud']:,}" if x.get('price_aud') else '?')} · {esc(ready_txt)}</p>
+<div class="chips">{chips}</div><p class="det">{esc(x.get('detour'))}. Pickup: {esc(x.get('pickup_on_way_home'))}.</p>
+{'<p class="caution">' + esc(x['caution']) + '</p>' if x.get('caution') else ''}
+<p class="foot"><span class="stage">{esc(STAGE.get(x.get('status'), x.get('status')))}</span>{link(x.get('breeder'))}</p></div></article>"""
+    return f"""<section class="pups"><div class="band">
+<h2>Puppy viewings</h2><p class="sub">{esc(v.get('want', ''))}. View on the way down, choose, collect on the way home from {esc(day_label((v.get('window_back') or {}).get('from')))}. Checks and the choice are kept in pet-harness.</p>
+<div class="plans">{strip}</div><div class="cards">{cards}</div></div></section>"""
+
+
 def route(t: dict) -> list[str]:
     stops: list[str] = []
     for d in t.get("days", []):
@@ -115,23 +184,7 @@ def render_trip(t: dict) -> str:
         f'{" · with " + esc(s.get("host")) if s.get("host") else ""}</td>'
         f'<td><span class="pill {esc(s.get("status"))}">{esc(STATUS_LABEL.get(s.get("status"), s.get("status")))}</span></td></tr>'
         for s in t.get("stays", []))
-    v = t.get("_viewings")
-    if v is None:
-        views = ""
-    else:
-        rows = "".join(
-            f'<tr><td><b>{esc(day_label((x.get("slot") or {}).get("date")))}</b><br>{esc((x.get("slot") or {}).get("time") or "")}</td>'
-            f'<td><b>{esc(x.get("town"))}</b><p class="adv">{esc(x.get("detour"))}</p></td>'
-            f'<td>{link(x.get("breeder"))}</td><td>{esc(str(x.get("status", "")).replace("_", " ").capitalize())}</td></tr>'
-            for x in v.get("viewings", []) or [])
-        body = (f'<table class="stack"><thead><tr><th>When</th><th>Where</th><th>Listing</th><th>Status</th></tr></thead>'
-                f'<tbody>{rows}</tbody></table>') if rows else (
-            '<p class="empty">No viewings yet. They are scheduled here as soon as the puppy list is in the trip folder: '
-            'Claude groups them by the route, drafts each message for you to send, and tracks the replies.</p>')
-        wd, wb = v.get("window_down") or {}, v.get("window_back") or {}
-        views = (f'<section class="band"><h2>Puppy viewings</h2><p class="sub">View and confirm {esc(day_label(wd.get("from")))} '
-                 f'to {esc(day_label(wd.get("to")))} around {esc(wd.get("base"))}; collect from {esc(day_label(wb.get("from")))}. '
-                 f'Breeder checks and the choice are kept in pet-harness.</p>{body}</section>')
+    views = render_viewings(t.get("_viewings"))
     return f"""
 <header class="band hero">
   <p class="kick">Trip · {esc(t['status'].replace('_', ' '))} · updated {esc(day_label(t.get('updated')))}</p>
@@ -174,6 +227,23 @@ thead th{font-size:13px;color:var(--mut);font-weight:600}
 .pill{display:inline-block;padding:2px 10px;border:2px solid var(--ink);font-size:13px;font-weight:700;white-space:nowrap}
 .pill.to_book,.pill.to_confirm{background:var(--red);border-color:var(--red);color:#fff}
 .adv{margin:6px 0 0;color:var(--mut);font-size:15px}.empty{padding:16px;background:var(--soft)}
+.pups{background:light-dark(#fff1e4,#24170f);border-top:4px solid var(--ink)}.pups h2{border:0;padding:0;font-size:32px;font-stretch:112%;font-weight:800}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin:20px 0 28px}
+.plan{background:var(--bg);padding:16px;border:2px solid var(--line)}.plan.on{border-color:var(--red)}.plan h3{margin:0;font-size:18px}.plan>p{margin:4px 0 12px;color:var(--mut);font-size:15px}
+.cells{display:grid;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));gap:6px}.cell{background:var(--soft);padding:8px;display:flex;flex-direction:column;gap:6px;font-size:13px}
+.cell i{color:var(--mut);font-style:normal}.dot{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--c);color:#fff;font-weight:700;padding:4px 8px;border-radius:99px;text-shadow:0 1px 2px #0008;font-size:13px}
+.dot.opt{background:transparent;color:var(--ink);border:2px dashed var(--c);text-shadow:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.pup{background:var(--bg);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 0 var(--line)}
+.pup.best{outline:4px solid var(--red)}.face{background:var(--c);position:relative;padding:14px 0 4px;display:flex;justify-content:center}
+.face svg{width:120px;height:100px;filter:drop-shadow(0 2px 0 #0003)}.face svg circle,.face svg path{stroke:#00000014}
+.ribbon{position:absolute;top:12px;right:12px;background:var(--red);color:#fff;font-weight:800;padding:4px 12px;border-radius:99px;font-size:13px}
+.info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}.info h3{margin:0;font-size:21px;line-height:1.15}
+.when{margin:0;font-weight:800;color:var(--red)}.town{margin:0;color:var(--mut)}.det{margin:0;font-size:14px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:13px;padding:3px 10px;border-radius:99px;font-weight:600}
+.chip.ok{background:light-dark(#d8f3dc,#173b22);color:light-dark(#14532d,#bbf7d0)}.chip.warn{background:light-dark(#ffe1c2,#4a2a10);color:light-dark(#8a3b00,#ffd3a8)}
+.chip.ask{background:var(--soft);color:var(--mut)}.caution{margin:0;font-size:14px;background:light-dark(#fff4c2,#3d3410);padding:8px 10px;border-radius:8px}
+.foot{margin:auto 0 0;padding-top:8px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:700}.stage{color:var(--ink)}
 .scroll{overflow-x:auto}a{color:inherit;text-decoration-color:var(--red);text-decoration-thickness:2px}footer{color:var(--mut);font-size:13px}
 @media(max-width:600px){table{font-size:14px}.days th{width:5.5em}.days .n{font-size:30px}.days .m{white-space:normal}.wait li{grid-template-columns:1fr;gap:2px}
 .stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}

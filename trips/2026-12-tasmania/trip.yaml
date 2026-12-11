@@ -107,6 +107,7 @@ open:
   - { id: airport-parking, ask: "Book Melbourne Airport parking, 18 Dec about 18:00 to 26 Dec about 13:30.", waiting_on: gordon, urgent: true }
   - { id: mollymook-confirmation, ask: "Forward the Mollymook Airbnb confirmation, or save it to the trip folder.", waiting_on: gordon, note: "Gordon is forwarding it" }
   - { id: puppy-messages, ask: "Send the six viewing messages on Gumtree (drafts in messages/), and tell Claude the replies.", waiting_on: gordon, urgent: true }
+  - { id: viewing-plan, ask: "Pick plan A (stay in Tallangatta to the 18th) or plan B (Melbourne night on the 17th, more Melbourne litters on the 18th). The flight is Fri 18 Dec 21:20 either way.", waiting_on: gordon, urgent: true }
   - { id: puppy-list-copy, ask: "Copy oodle-puppy-shortlist.md from Downloads into the trip folder, so the original is kept.", waiting_on: gordon }
   - { id: airbnb-mail, ask: "Gmail filter: forward Airbnb mail from the personal Gmail to gordon@ventureharness.com, so Claude sees every booking.", waiting_on: gordon }
   - { id: rental-pickup-day, ask: "Is the rental car collected on Sun 20 or Mon 21 Dec?", waiting_on: gordon, note: "ask Ian" }
