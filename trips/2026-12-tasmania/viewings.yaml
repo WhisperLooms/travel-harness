@@ -1,0 +1,21 @@
+# Puppy viewings on this trip: when and where, and the messages that arrange them.
+# Who the breeders are, their checks and the choice live in pet-harness (selection/breeders.yaml,
+# selection/visits/). Rows here point to a breeder by its pet-harness id; nothing about the
+# breeder is copied here.
+#
+# window_down: view and confirm on the way to Melbourne. window_back: collect on the way home.
+window_down: { from: 2026-12-15, to: 2026-12-18, base: Tallangatta }
+window_back: { from: 2026-12-26, to: null, base: Tallangatta }
+source_list: null            # the puppy list in the trip folder, once Gordon adds it
+updated: 2026-12-12
+
+# status: to_contact | message_drafted | message_sent | slot_offered | booked | viewed | chosen | declined | collected
+viewings: []
+#  - breeder: gumtree-1345505543   # pet-harness id
+#    town: null
+#    detour_km: null                # extra driving against the direct route
+#    slot: { date: null, time: null }
+#    status: to_contact
+#    message: messages/2026-12-13-gumtree-1345505543.md
+#    pickup: { date: null, time: null }
+#    waiting_on: gordon

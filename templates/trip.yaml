@@ -1,0 +1,16 @@
+id: YYYY-MM-place
+title: null
+status: idea                 # idea | planning | confirmed | under_way | done
+travellers: []               # gordon, maria
+companions: []               # { name, role }
+vehicle: null                # vehicle-harness id, if driving our own car
+pets: {}                     # pet-harness id: { arrangement, with, where, from, until }
+start: null
+end: null
+updated: null
+sources: {}                  # name: { kind: document | email | gordon | maria | <companion>, drive | message_id, title }
+drive_folder: null
+days: []                     # { date, where, plan, travel: drive | fly | ferry | train | [..] }
+stays: []                    # { from, to, place, kind: hotel | airbnb | friends | camp, booked_by, status, confirmation }
+bookings: []                 # { id, what, status: to_book | to_confirm | booked | cancelled, booked_by, source, advice }
+open: []                     # { id, ask, waiting_on, urgent }
