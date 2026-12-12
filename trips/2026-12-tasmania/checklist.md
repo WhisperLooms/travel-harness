@@ -2,7 +2,7 @@
 
 ## Before leaving home (13 Dec)
 - [ ] Volvo pre-trip check (vehicle-harness `vehicles/volvo/checks/2026-12-tasmania.md`)
-- [ ] Book Melbourne Airport parking, 18 Dec about 18:00 to 26 Dec about 13:30
+- [x] Book Melbourne Airport parking: Value North, 18 Dec 19:30 to 26 Dec 14:00 (booked 12 Dec, QR code in the email)
 - [ ] Milky: food, lead, bed, any medication and the vet's details for the minders
 - [ ] Puppy kit for the trip home: crate, puppy food, blankets, towels, bowls, poo bags
 - [ ] Boat secured at home

@@ -38,7 +38,7 @@ days:
     plan: "Puppy viewing at Wangaratta (or on the way on the 18th). Decide on the puppy and agree the pickup date with the owner."
   - date: 2026-12-18
     where: Tallangatta to Melbourne Airport, fly to Launceston
-    plan: "Leave Milky with the minders. Leave Tallangatta by about 12:00 if viewing at Thomastown (16:00 to 17:30, 20 min from the airport), otherwise by 14:00 (about 310 km, 3.5 h). Park at the airport. Meet Ian and Hilary at T3 by 20:20. VA1380 21:20, arrive Launceston 22:30. Taxi or Uber to the townhouse, about 15 min."
+    plan: "Leave Milky with the minders. Leave Tallangatta by about 12:00 if viewing at Thomastown (16:00 to 17:30, 20 min from the airport), otherwise by 14:00 (about 310 km, 3.5 h). Park at Value North (booked, entry from 19:30; QR code in the email), bus to T4 and walk to T3. Meet Ian and Hilary at T3 by 20:20. VA1380 21:20, arrive Launceston 22:30. Taxi or Uber to the townhouse, about 15 min."
     travel: [drive, fly]
   - { date: 2026-12-19, where: Launceston, plan: "Launceston." }
   - { date: 2026-12-20, where: Launceston, plan: "Ian collects the rental car (Mitsubishi Outlander) at Launceston Airport, 09:30. The itinerary's layout puts this on Sun 20 or Mon 21 Dec: check with Ian." }
@@ -58,7 +58,7 @@ days:
     travel: drive
   - date: 2026-12-26
     where: Four Mile Creek to Melbourne Airport to Tallangatta
-    plan: "Leave 07:30 for Launceston Airport (about 1 h 40 min). Ian returns the car 09:30. VA1367 11:30, arrive Melbourne T3 12:40. Collect the car and drive to Tallangatta (about 3.5 h) for Milky and, if chosen, the puppy."
+    plan: "Leave 07:30 for Launceston Airport (about 1 h 40 min). Ian returns the car 09:30. VA1367 11:30, arrive Melbourne T3 12:40. Bus back to Value North (exit booked by 14:00), collect the car and drive to Tallangatta (about 3.5 h) for Milky and, if chosen, the puppy."
     travel: [drive, fly, drive]
   - date: null
     where: Tallangatta
@@ -96,19 +96,13 @@ bookings:
     booked_by: ian
     source: itinerary
   - id: airport-parking-mel
-    what: "Melbourne Airport parking for the Volvo, in about 18:00 Fri 18 Dec, out about 13:30 Sat 26 Dec (8 days)"
-    status: to_book
-    booked_by: null
-    source: null
-    options:
-      - { name: "Melbourne Airport Value car park (official, on-airport)", url: "https://melbourneairport.com.au/parking-product/value-parking", how: "Outdoor. Free bus every 15 min, 24 h, to the T4 stop, then a short walk to T3. Flat daily rate, cheaper booked online. Price for your times: book at parking.melbourneairport.com.au" }
-      - { name: "Melbourne Airport terminal car park (official)", url: "https://parking.melbourneairport.com.au/en/search-results/", how: "Undercover, walk straight to T3, no bus. Dearest of the three; worth it at 20:00 with bags if the gap is small" }
-      - { name: "Andrews Airport Parking, Westmeadows (off-airport)", url: "https://www.andrewsairportpark.com.au/melbourne/long-term-airport-parking", how: "About 5 km away, on-demand shuttle about 6 min, open 24 h. About $120 outdoor or $165 undercover for 8 days (their site, 12 Dec; prices move)" }
-    advice: "Book online before you leave home: it is much cheaper than the gate rate, and Christmas week fills. Value car parks are the cheapest on-airport choice, with a free bus every 15 minutes, 24 hours, to the T4 stop and a short walk to T3. A terminal car park is a walk to T3 and costs more, but saves the bus at 20:00 with bags and again on the way out. Off-airport compared: Andrews Airport Parking, Westmeadows (5 km away, on-demand shuttle about 6 min, open 24 h) quotes about $120 outdoor or $165 undercover for 8 days, prices dynamic (checked 2026-12-12). Check the official Value price for your exact times at parking.melbourneairport.com.au: if it is within about $20 of Andrews, take Value (no third party, bus every 15 min)."
+    what: "Melbourne Airport Value North car park for the Volvo: in Fri 18 Dec 19:30, out Sat 26 Dec 14:00. $120 inc GST, paid. Scan the QR code in the email to enter and exit; free bus every 15 min to T4, short walk to T3. Amend or cancel up to 2 h before entry."
+    status: booked
+    booked_by: gordon
+    source: "email 1a267b9220c33e27 (gordon@ventureharness.com, 12 Dec 2026): booking reference, QR code and wallet pass are there"
+    advice: "Entry is booked from 19:30 and you meet Ian and Hilary at T3 by 20:20: allow 10 to 20 min for the bus. Landing 12:40 on the 26th leaves time before the 14:00 exit; extend online after entry if the flight is late."
 
 open:
-  - { id: flight-date, ask: "Gordon wrote 19 Dec; Ian's itinerary says the flight is Fri 18 Dec. Confirm.", waiting_on: gordon }
-  - { id: airport-parking, ask: "Book Melbourne Airport parking, 18 Dec about 18:00 to 26 Dec about 13:30.", waiting_on: gordon, urgent: true }
   - { id: puppy-messages, ask: "Send the six viewing messages on Gumtree (drafts in messages/), and tell Claude the replies.", waiting_on: gordon, urgent: true }
   - { id: puppy-list-copy, ask: "Copy oodle-puppy-shortlist.md from Downloads into the trip folder, so the original is kept.", waiting_on: gordon }
   - { id: airbnb-mail, ask: "Make it automatic: a Gmail filter in the personal Gmail that forwards mail from automated@airbnb.com to gordon@ventureharness.com (one forward done by hand on 12 Dec).", waiting_on: gordon }

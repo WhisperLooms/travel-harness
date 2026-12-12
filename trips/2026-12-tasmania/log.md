@@ -7,3 +7,5 @@ Dated events, newest last.
 - 2026-12-12: Puppy section redesigned (day strip, cards). Two plans for 16 to 18 Dec: A stays in Tallangatta, B adds a Melbourne night on the 17th and two Melbourne litters on the 18th.
 - 2026-12-12: Mollymook Airbnb confirmation received (forwarded to gordon@ventureharness.com): in after 14:00 Sun 13, out by 10:00 Tue 15. Watchlist read: registration numbers, photo links and cautions added to the viewings.
 - 2026-12-12: Gordon chose plan A: stay in Tallangatta to the 18th (Canberra 15, Chiltern 16, Wangaratta 17, Thomastown 18 on the way to the airport). No Melbourne hotel.
+
+- 2026-12-12: Gordon booked Melbourne Airport parking (Value North, 18 Dec 19:30 to 26 Dec 14:00, $120 paid; email 1a267b9220c33e27). Booking parking from the 18th settles the flight date: Fri 18 Dec, as in Ian's itinerary.
