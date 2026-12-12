@@ -103,9 +103,9 @@ viewings:
     slot: { date: 2026-12-15, time: "around 11:30" }
     slot_b: { date: 2026-12-15, time: "around 10:30", optional: true }
     pickup_on_way_home: "on the Hume"
-    status: message_drafted
+    status: message_sent
     message: messages/2026-12-12-gumtree-1346084056.md
-    waiting_on: gordon
+    waiting_on: seller
   - breeder: gumtree-1346127313
     photo_shows: { sex: unknown, note: "two pups, not labelled" }   # cover photo, checked by Claude 2026-12-12
     girls_in_photos: "Sexes not identified in the ad"
