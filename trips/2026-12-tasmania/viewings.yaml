@@ -126,7 +126,7 @@ viewings:
     ready: now
     leg: from Tallangatta
     detour: "about 50 min from Tallangatta"
-    slot: { date: 2026-12-16, time: "around 10:00 (asked)" }
+    slot: { date: 2026-12-16, time: "16 or 17 Dec (asked)" }
     slot_b: { date: 2026-12-16, time: "morning" }
     pickup_on_way_home: "near the Hume"
     status: message_sent
