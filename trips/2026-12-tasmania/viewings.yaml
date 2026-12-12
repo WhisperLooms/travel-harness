@@ -47,8 +47,9 @@ viewings:
     message: messages/2026-12-12-gumtree-1346181079.md
     waiting_on: gordon
   - breeder: gumtree-1345698316
-    photo_shows: { sex: boy, note: 'labelled "Male 1"' }   # cover photo, checked by Claude 2026-12-12
-    girls_in_photos: "4 females when listed; not identified by photo"
+    photo_shows: { sex: girl, photo: 2, note: 'labelled "Female 1"' }   # cover photo, checked by Claude 2026-12-12
+    girls_in_photos: "4 girls when listed (photos 2, 4, 5, 6: Female 1 to 4); photos 1 and 3 are boys"
+    girl_photos: [2, 4, 5, 6]
     photos:
       - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/bfa85382-2254-4ccf-9f98-7e3f97f2e89c.jpg
       - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/c5820fb6-fa23-4845-965a-989b2ea154ef.jpg
@@ -75,9 +76,10 @@ viewings:
     message: messages/2026-12-12-gumtree-1345698316.md
     waiting_on: gordon
   - breeder: gumtree-1346084056
-    photo_shows: { sex: unknown, note: 'labelled "Louie", sex not stated' }   # cover photo, checked by Claude 2026-12-12
+    photo_shows: { sex: likely_girl, photo: 2, note: 'named "Heidi" in pink; the ad never states sex' }   # cover photo, checked by Claude 2026-12-12
     caution: "same ad template and BIN as a Crookwell ad that gives a different club number (PPDBA 046 against 078): ask which is right"
-    girls_in_photos: "Sexes not identified in the ad"
+    girls_in_photos: "Probably girls: Heidi, Ellie, Molly (photos 2, 5, 6, names in pink); the ad never says"
+    girl_photos: [2, 5, 6]
     photos:
       - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/57ae9f8d-b233-40ff-9044-a9573629bf58.jpg
       - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/18f39a60-7a89-48ef-8006-2d6f9a2aa9d3.jpg
@@ -130,8 +132,9 @@ viewings:
     message: messages/2026-12-12-gumtree-1346127313.md
     waiting_on: gordon
   - breeder: gumtree-1343988379
-    photo_shows: { sex: girl, note: 'labelled "GIRL 3"' }   # cover photo, checked by Claude 2026-12-12
-    girls_in_photos: "3 girls, 2 boys; not identified by photo"
+    photo_shows: { sex: girl, photo: 1, note: 'labelled "GIRL 3"' }   # cover photo, checked by Claude 2026-12-12
+    girls_in_photos: "3 girls (photos 1, 4, 5: Girl 3, Girl 1, Girl 2); photos 2 and 3 are boys"
+    girl_photos: [1, 4, 5]
     photos:
       - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/e1179448-8206-4ac3-a189-3b7fa11ee326.jpg
       - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/c7abf708-d552-4623-a8db-300194654877.jpg
@@ -157,9 +160,10 @@ viewings:
     message: messages/2026-12-12-gumtree-1343988379.md
     waiting_on: gordon
   - breeder: gumtree-1345614476
-    photo_shows: { sex: girl, note: 'labelled "purple girl"' }   # cover photo, checked by Claude 2026-12-12
+    photo_shows: { sex: girl, photo: 1, note: 'labelled "purple girl"' }   # cover photo, checked by Claude 2026-12-12
     caution: "breeder ID field repeats the PER source number; DNA testing is claimed in the title only: ask for the reports"
-    girls_in_photos: "Sexes not identified in the ad"
+    girls_in_photos: "Girls in photos 1 to 5 (purple, black, brown, pink, yellow collars); 6 is a boy; 8 and 9 are mum and dad. Ad says 3 pups, so some may be sold"
+    girl_photos: [1, 2, 3, 4, 5]
     photos:
       - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/66d7e88f-94a0-4c2f-9056-1b1d313713ac.jpg
       - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/1b9a7dc0-6888-479c-b58c-b19d19a6cbf5.jpg
@@ -240,8 +244,8 @@ viewings:
     message: null
     waiting_on: gordon
   - breeder: gumtree-1345828313
-    photo_shows: { sex: unknown, note: "ruby pup; the girls are the ruby pups with white markings" }   # cover photo, checked by Claude 2026-12-12
-    girls_in_photos: "Girls are the two ruby pups with white markings"
+    photo_shows: { sex: likely_girl, photo: 6, note: 'ruby pup with white markings; the ad says those are the girls' }   # cover photo, checked by Claude 2026-12-12
+    girls_in_photos: "Girls are the two ruby pups with white markings (photos 1 to 7, not labelled); 8 and 9 are adult dogs"
     photos:
       - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/d154edc8-6f1d-409e-b5a6-c1992c4b3cbd.jpg
       - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/53f7092c-1335-44b5-bb5c-04950a2f1271.jpg

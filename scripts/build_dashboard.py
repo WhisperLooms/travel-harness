@@ -112,6 +112,7 @@ def pup_svg(color: str) -> str:
 def sex_badge(x: dict) -> str:
     ps = x.get("photo_shows") or {}
     label = {"girl": "Girl in this photo", "boy": "Boy in this photo: girls' photos asked for",
+             "likely_girl": "Probably a girl",
              "unknown": "Photo may not be a girl"}.get(ps.get("sex"), "")
     return f'<span class="sex {esc(ps.get("sex", "unknown"))}">{esc(label)}</span>' if label else ""
 
@@ -120,7 +121,10 @@ def photo_links(x: dict) -> str:
     ps = x.get("photos") or []
     if not ps:
         return ""
-    links = "".join(f'<a href="{esc(u)}">{i}</a>' for i, u in enumerate(ps, 1))
+    gp = set(x.get("girl_photos") or [])
+    links = "".join(f'<a{" class=g title=Girl" if i in gp else ""} href="{esc(u)}">{i}</a>' for i, u in enumerate(ps, 1))
+    if gp:
+        links += '<em class="gkey">pink = girl</em>'
     girls = f'<span>{esc(x["girls_in_photos"])}</span>' if x.get("girls_in_photos") else ""
     return f'<p class="photos"><b>Photos</b>{links}{girls}</p>'
 
@@ -162,8 +166,10 @@ def render_viewings(v) -> str:
                  + (f'<span class="chip ok">{esc(x["coat"])}</span>' if x.get("coat") else '<span class="chip ask">Coat to ask</span>'))
         ready = x.get("ready")
         ready_txt = "Ready now" if str(ready) == "now" else f"Ready {day_label(ready)}" if ready else ""
+        shows = x.get("photo_shows") or {}
+        cover = esc(f"photos/{x['breeder']}-{int(shows.get('photo', 1))}.jpg")
         cards += f"""<article class="pup{' best' if x.get('best_fit') else ''}" style="--c:{color[x['breeder']]}">
-<div class="face">{pup_svg(color[x['breeder']])}<img class="{esc((x.get('photo_shows') or {}).get('sex', 'unknown'))}" src="photos/{esc(x['breeder'])}-1.jpg" alt="Photo from the ad" onerror="this.remove()">{sex_badge(x)}{'<span class="ribbon">Best fit</span>' if x.get('best_fit') else ''}</div>
+<div class="face">{pup_svg(color[x['breeder']])}<img class="blur" src="{cover}" alt="" onerror="this.remove()"><img class="{esc(shows.get('sex', 'unknown'))}" src="{cover}" alt="Photo from the ad" onerror="this.remove()">{sex_badge(x)}{'<span class="ribbon">Best fit</span>' if x.get('best_fit') else ''}</div>
 <div class="info"><p class="when">{esc(when)}</p><h3>{esc(x.get('name') + ', ' if x.get('name') else '')}{esc(x.get('breed'))}</h3>
 <p class="town">{esc(x.get('town'))} · ${esc(f"{x['price_aud']:,}" if x.get('price_aud') else '?')} · {esc(ready_txt)}</p>
 <div class="chips">{chips}</div><p class="det">{esc(x.get('detour'))}. Pickup: {esc(x.get('pickup_on_way_home'))}.</p>
@@ -262,9 +268,9 @@ thead th{font-size:13px;color:var(--mut);font-weight:600}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
 .pup{background:var(--bg);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 0 var(--line)}
 .pup.best{outline:4px solid var(--red)}.face{background:var(--c);position:relative;padding:14px 0 4px;display:flex;justify-content:center}
-.sex{position:absolute;left:12px;bottom:12px;z-index:1;padding:4px 12px;border-radius:99px;font-size:13px;font-weight:800;background:#fff;color:#111}.sex.girl{background:#d6247a;color:#fff}.sex.boy{background:#111;color:#fff}
-.face img.boy{filter:grayscale(1) opacity(.45)}.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.face{min-height:230px;align-items:center}
-.photos{margin:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px}.photos a{display:inline-grid;place-items:center;min-width:32px;height:32px;border-radius:99px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}.photos span{flex-basis:100%;color:var(--mut);font-size:13px}
+.sex{position:absolute;left:12px;bottom:12px;z-index:1;padding:4px 12px;border-radius:99px;font-size:13px;font-weight:800;background:#fff;color:#111}.sex.girl{background:#d6247a;color:#fff}.sex.boy{background:#111;color:#fff}.sex.likely_girl{background:#f7c6dd;color:#7a0f45}
+.face img.boy{filter:grayscale(1) opacity(.45)}.face{overflow:hidden}.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.face img.blur{object-fit:cover;filter:blur(18px) brightness(.85);transform:scale(1.15)}.face{min-height:260px;align-items:center}
+.photos{margin:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px}.photos a{display:inline-grid;place-items:center;min-width:32px;height:32px;border-radius:99px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}.photos a.g{background:#d6247a;color:#fff}.photos .gkey{font-style:normal;font-size:12px;font-weight:700;color:#d6247a;margin-left:4px}.photos span{flex-basis:100%;color:var(--mut);font-size:13px}
 .face svg{width:120px;height:100px;filter:drop-shadow(0 2px 0 #0003)}.face svg circle,.face svg path{stroke:#00000014}
 .ribbon{position:absolute;top:12px;right:12px;background:var(--red);color:#fff;font-weight:800;padding:4px 12px;border-radius:99px;font-size:13px}
 .info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}.info h3{margin:0;font-size:21px;line-height:1.15}
