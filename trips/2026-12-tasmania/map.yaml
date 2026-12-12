@@ -50,8 +50,8 @@ viewings:
 # Legs in travel order. mode: drive | fly. optional: a side trip still to decide.
 legs:
   - { date: 2026-12-13, mode: drive, path: [tascott, sydney, nowra, mollymook] }
-  - { date: 2026-12-15, mode: drive, path: [mollymook, braidwood, goulburn, yass, gundagai, albury, tallangatta] }
-  - { date: 2026-12-15, mode: drive, optional: true, path: [goulburn, canberra, yass], note: "Canberra: long shot" }
+  - { date: 2026-12-15, mode: drive, path: [mollymook, braidwood, canberra, yass, gundagai, albury, tallangatta] }
+  - { date: 2026-12-15, mode: drive, optional: true, path: [braidwood, goulburn, yass], note: "Goulburn: only if DNA-tested" }
   - { date: 2026-12-17, mode: drive, path: [tallangatta, wangaratta, tallangatta] }
   - { date: 2026-12-18, mode: drive, path: [tallangatta, albury, wangaratta, seymour, thomastown, mel-airport] }
   - { date: 2026-12-18, mode: fly, path: [mel-airport, launceston] }

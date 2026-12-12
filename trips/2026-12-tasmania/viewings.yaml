@@ -12,7 +12,7 @@ updated: 2026-12-12
 
 # Two ways to run the 16th to 18th; the flight is Fri 18 Dec 21:20 either way (Ian's itinerary).
 plans:
-  a: { name: "Stay in Tallangatta to the 18th", summary: "Goulburn on the 15th, Wangaratta on the 16th or 17th, Thomastown on the way to the airport on the 18th. No Melbourne hotel. (Chiltern pup sold.)" }
+  a: { name: "Stay in Tallangatta to the 18th", summary: "Canberra on the 15th (Goulburn only if Brent and Emma show DNA results), Wangaratta on the 16th or 17th, Thomastown on the way to the airport on the 18th. No Melbourne hotel. (Chiltern pup sold.)" }
   b: { name: "Melbourne night on the 17th", summary: "Wangaratta on the 16th. Leave Milky and drive down on the 17th, Thomastown on the way. Melbourne litters on the 18th, then the airport. Needs a hotel on the 17th." }
 chosen_plan: a                # Gordon, 2026-12-12 11:17
 
@@ -39,8 +39,8 @@ viewings:
     ready: 2026-12-20
     best_fit: true
     leg: Mollymook to Tallangatta
-    detour: "long shot: from Goulburn via Canberra to Yass adds about 1 h"
-    slot: { date: 2026-12-15, time: "around 12:00, long shot", optional: true }
+    detour: "on the main route via Braidwood and Canberra"
+    slot: { date: 2026-12-15, time: "around 12:00" }
     slot_b: { date: 2026-12-15, time: "around 12:00" }
     pickup_on_way_home: "Canberra is about 40 min off the Hume at Yass"
     status: message_drafted
@@ -100,8 +100,8 @@ viewings:
     price_aud: 1600
     ready: now
     leg: Mollymook to Tallangatta
-    detour: "same Goulburn stop"
-    slot: { date: 2026-12-15, time: "around 11:30" }
+    detour: "via Tarago and Goulburn instead of Canberra; only if their parents are DNA tested"
+    slot: { date: 2026-12-15, time: "only if DNA-tested; via Tarago adds about 1 h", optional: true }
     slot_b: { date: 2026-12-15, time: "around 10:30", optional: true }
     pickup_on_way_home: "on the Hume"
     status: message_sent
