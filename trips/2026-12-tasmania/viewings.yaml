@@ -4,6 +4,7 @@
 # pet-harness (selection/breeders.yaml, selection/visits/), by the same id.
 window_down: { from: 2026-12-15, to: 2026-12-18, base: Tallangatta }
 window_back: { from: 2026-12-26, to: null, base: Tallangatta, note: "pickup 27 to 29 Dec; one or two nights in Tallangatta, return date open" }
+source_list_2: { kind: gordon, title: "gumtree-watchlist-2026-12-12.md (watchlist read 11:00, photo links)", where: "Gordon's Downloads; copy in project files travel-harness/2026-12-tasmania/" }
 source_list: { kind: gordon, title: "oodle-puppy-shortlist.md v2 (Gumtree search, 12 Dec 2026)", where: "Gordon's Downloads; to copy into the trip folder" }
 rule: "No more than about 1 hour off the route or from Tallangatta (Gordon, 2026-12-12)"
 want: "Female, poodle cross, about 10 to 20 kg grown, non-shedding coat, DNA-tested parents"
@@ -18,6 +19,13 @@ chosen_plan: null
 # size_fit: ok (ad states 10-20 kg) | over | under | ask
 viewings:
   - breeder: gumtree-1346181079
+    girls_in_photos: "One girl (Raffaello) and one boy (Tobler); ad does not say which photo is which"
+    photos:
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/c077f03e-feee-4cbb-a03c-15f49d04a579.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/8d6d4367-b539-4019-89a3-c35ac4af131b.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/6c4c6ae5-9c11-4e1b-86c3-f3d2f5ea7b0c.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/ac3b041e-6273-4036-be85-ee794b0cb607.jpg
+    registration_ad: "Breeder ID field B000847947; RPBA 4128"
     list_ref: 1
     name: Raffaello
     breed: F1b groodle
@@ -38,6 +46,15 @@ viewings:
     message: messages/2026-12-12-gumtree-1346181079.md
     waiting_on: gordon
   - breeder: gumtree-1345698316
+    girls_in_photos: "4 females when listed; not identified by photo"
+    photos:
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/bfa85382-2254-4ccf-9f98-7e3f97f2e89c.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/c5820fb6-fa23-4845-965a-989b2ea154ef.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/91e67658-02fc-493b-89af-6c50786cfabb.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/b496f8e0-adbe-451d-85b4-97bc622923b4.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/8dc74cef-cec5-4cb5-9edf-c8986ca91cd7.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/1da66880-e25d-4e20-8116-202b40b4c5e9.jpg
+    registration_ad: "BIN B000616135; PPDBA 025"
     list_ref: 11
     breed: Mini F1b groodle
     town: Goulburn NSW
@@ -56,6 +73,16 @@ viewings:
     message: messages/2026-12-12-gumtree-1345698316.md
     waiting_on: gordon
   - breeder: gumtree-1346084056
+    caution: "same ad template and BIN as a Crookwell ad that gives a different club number (PPDBA 046 against 078): ask which is right"
+    girls_in_photos: "Sexes not identified in the ad"
+    photos:
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/57ae9f8d-b233-40ff-9044-a9573629bf58.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/18f39a60-7a89-48ef-8006-2d6f9a2aa9d3.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/8a2c5468-7927-478d-bde2-5522fda945a0.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/4db7e134-b50f-4591-9407-369e18bf6762.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/1c4dc445-2623-448e-ad4f-e54e3320fed2.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/55eaab30-4494-474d-949d-8337328f2e72.jpg
+    registration_ad: "BIN B000614218; PPDBA 078"
     list_ref: 10
     breed: Teddy bear groodle
     town: Goulburn NSW
@@ -74,6 +101,13 @@ viewings:
     message: messages/2026-12-12-gumtree-1346084056.md
     waiting_on: gordon
   - breeder: gumtree-1346127313
+    girls_in_photos: "Sexes not identified in the ad"
+    photos:
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/4528a8c7-2d62-4f22-bfb4-eb923a71be4e.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/bf5f0ab4-f745-4c79-8b3f-28afb0050601.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/85811f79-cca9-487a-86de-581886d5f4b2.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/c111c146-29af-4f29-b345-40650154a501.jpg
+    registration_ad: "PER source RB299188; RPBA 15255"
     list_ref: 13
     breed: Spoodle, chocolate and caramel
     town: Chiltern VIC
@@ -92,6 +126,14 @@ viewings:
     message: messages/2026-12-12-gumtree-1346127313.md
     waiting_on: gordon
   - breeder: gumtree-1343988379
+    girls_in_photos: "3 girls, 2 boys; not identified by photo"
+    photos:
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/e1179448-8206-4ac3-a189-3b7fa11ee326.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/c7abf708-d552-4623-a8db-300194654877.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/7c80e7fd-644e-412a-8ff0-06a06aea560c.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/a24166cd-4a3f-4bb9-9f21-de3d1ba5c776.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/49b5e161-732f-47a4-8308-87dec229e57f.jpg
+    registration_ad: "PER source MB164123; no club number (owner)"
     list_ref: 14
     breed: Spoodle, 3 girls
     town: Wangaratta VIC
@@ -110,6 +152,16 @@ viewings:
     message: messages/2026-12-12-gumtree-1343988379.md
     waiting_on: gordon
   - breeder: gumtree-1345614476
+    caution: "breeder ID field repeats the PER source number; DNA testing is claimed in the title only: ask for the reports"
+    girls_in_photos: "Sexes not identified in the ad"
+    photos:
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/66d7e88f-94a0-4c2f-9056-1b1d313713ac.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/1b9a7dc0-6888-479c-b58c-b19d19a6cbf5.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/7b2fa778-4c5c-4ece-bf89-2a367750d4ab.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/4f41081e-6752-4242-9c64-129364a925fe.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/cc050f6b-c07e-4acb-bcc1-2e5a36d92a05.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/7d5e64b4-b13e-4767-95fa-cab107dde3cc.jpg
+    registration_ad: "PER source RB234610; RPBA, \"breeder number 14250\" in the text"
     list_ref: 4
     breed: Spoodle, DNA-tested parents
     town: Thomastown VIC
@@ -128,6 +180,15 @@ viewings:
     message: messages/2026-12-12-gumtree-1345614476.md
     waiting_on: gordon
   - breeder: gumtree-1345258523
+    girls_in_photos: "Ad is listed as female"
+    photos:
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/a87dd99d-a2d9-4a1a-97a0-ca573b077e86.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/4454f9a5-ccb6-46bf-8a7c-5f5e596e1cea.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/199bd0ac-cefc-4e13-8d47-bab25eed7cff.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/925c7c1d-4a2a-4eaf-b63f-f575d9d36792.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/dda19352-22f9-428c-a127-64f16fb2a871.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/7e5bc06d-8eca-459b-bf6c-1738a56a285c.jpg
+    registration_ad: "PER source MB168652; NCPI 9004180"
     list_ref: 15
     breed: Groodle
     town: Endeavour Hills VIC
@@ -146,6 +207,12 @@ viewings:
     message: null
     waiting_on: gordon
   - breeder: gumtree-1346210425
+    girls_in_photos: "Sexes not identified in the ad"
+    photos:
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/fe6c4fed-537c-49e0-9e06-59431fe3b483.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/52d94728-312e-4751-aab1-ee8c18bd1536.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/ac08ac91-a818-4e0b-959b-ce9d0c2260f8.jpg
+    registration_ad: "PER source EE232534; no club number (owner)"
     list_ref: 3
     breed: Sheepadoodle F2
     town: Wantirna South VIC
@@ -165,6 +232,15 @@ viewings:
     message: null
     waiting_on: gordon
   - breeder: gumtree-1345828313
+    girls_in_photos: "Girls are the two ruby pups with white markings"
+    photos:
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/d154edc8-6f1d-409e-b5a6-c1992c4b3cbd.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/53f7092c-1335-44b5-bb5c-04950a2f1271.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/5e25ca31-b58f-4290-99e8-2f5d4ca15100.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/a3445ccf-4575-42b8-8647-149e26a49da1.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/c785530c-3159-4270-b2de-1f1f2f2969cc.jpg
+      - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/8e8d5449-3be4-42bf-a873-d7a09c23fd1c.jpg
+    registration_ad: "BIN B001099580; MDBA 12557"
     list_ref: 6
     breed: Bordoodle, 2 ruby girls
     town: Gordon NSW

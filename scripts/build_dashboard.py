@@ -101,6 +101,15 @@ def pup_svg(color: str) -> str:
             f'<path d="M54 70q6 6 12 0" stroke="#1b120c" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>')
 
 
+def photo_links(x: dict) -> str:
+    ps = x.get("photos") or []
+    if not ps:
+        return ""
+    links = "".join(f'<a href="{esc(u)}">{i}</a>' for i, u in enumerate(ps, 1))
+    girls = f'<span>{esc(x["girls_in_photos"])}</span>' if x.get("girls_in_photos") else ""
+    return f'<p class="photos"><b>Photos</b>{links}{girls}</p>'
+
+
 def render_viewings(v) -> str:
     if v is None:
         return ""
@@ -139,11 +148,12 @@ def render_viewings(v) -> str:
         ready = x.get("ready")
         ready_txt = "Ready now" if str(ready) == "now" else f"Ready {day_label(ready)}" if ready else ""
         cards += f"""<article class="pup{' best' if x.get('best_fit') else ''}" style="--c:{color[x['breeder']]}">
-<div class="face">{pup_svg(color[x['breeder']])}{'<span class="ribbon">Best fit</span>' if x.get('best_fit') else ''}</div>
+<div class="face">{pup_svg(color[x['breeder']])}<img src="photos/{esc(x['breeder'])}-1.jpg" alt="Photo from the ad" onerror="this.remove()">{'<span class="ribbon">Best fit</span>' if x.get('best_fit') else ''}</div>
 <div class="info"><p class="when">{esc(when)}</p><h3>{esc(x.get('name') + ', ' if x.get('name') else '')}{esc(x.get('breed'))}</h3>
 <p class="town">{esc(x.get('town'))} · ${esc(f"{x['price_aud']:,}" if x.get('price_aud') else '?')} · {esc(ready_txt)}</p>
 <div class="chips">{chips}</div><p class="det">{esc(x.get('detour'))}. Pickup: {esc(x.get('pickup_on_way_home'))}.</p>
 {'<p class="caution">' + esc(x['caution']) + '</p>' if x.get('caution') else ''}
+{photo_links(x)}
 <p class="foot"><span class="stage">{esc(STAGE.get(x.get('status'), x.get('status')))}</span>{link(x.get('breeder'))}</p></div></article>"""
     return f"""<section class="pups"><div class="band">
 <h2>Puppy viewings</h2><p class="sub">{esc(v.get('want', ''))}. View on the way down, choose, collect on the way home from {esc(day_label((v.get('window_back') or {}).get('from')))}. Checks and the choice are kept in pet-harness.</p>
@@ -236,6 +246,8 @@ thead th{font-size:13px;color:var(--mut);font-weight:600}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
 .pup{background:var(--bg);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 0 var(--line)}
 .pup.best{outline:4px solid var(--red)}.face{background:var(--c);position:relative;padding:14px 0 4px;display:flex;justify-content:center}
+.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.face{min-height:150px;align-items:center}
+.photos{margin:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px}.photos a{display:inline-grid;place-items:center;min-width:32px;height:32px;border-radius:99px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}.photos span{flex-basis:100%;color:var(--mut);font-size:13px}
 .face svg{width:120px;height:100px;filter:drop-shadow(0 2px 0 #0003)}.face svg circle,.face svg path{stroke:#00000014}
 .ribbon{position:absolute;top:12px;right:12px;background:var(--red);color:#fff;font-weight:800;padding:4px 12px;border-radius:99px;font-size:13px}
 .info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}.info h3{margin:0;font-size:21px;line-height:1.15}
