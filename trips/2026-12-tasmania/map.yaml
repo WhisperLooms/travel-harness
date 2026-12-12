@@ -19,7 +19,7 @@ places:
   mel-airport:    { name: Melbourne Airport, kind: airport, lat: -37.67, lon: 144.84, label: left }
   endeavour-hills: { name: Endeavour Hills, kind: viewing, lat: -37.977, lon: 145.258 }
   wantirna-south: { name: Wantirna South, kind: viewing, lat: -37.87, lon: 145.22 }
-  gordon-nsw:     { name: Gordon, kind: viewing, lat: -33.756, lon: 151.15 }
+  gordon-nsw:     { name: Pymble, kind: viewing, lat: -33.744, lon: 151.142 }
   launceston:     { name: Launceston, kind: stay, lat: -41.44, lon: 147.14, label: left }
   lst-airport:    { name: Launceston Airport, kind: via, lat: -41.545, lon: 147.21 }
   hobart:         { name: Hobart, kind: stay, lat: -42.88, lon: 147.33, label: left }

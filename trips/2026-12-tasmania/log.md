@@ -20,3 +20,4 @@ Dated events, newest last.
 - 2026-12-12: Gordon: back to the original plan for 15 Dec. Canberra (Raffaello, parents DNA tested) is the main viewing; Goulburn (Brent and Emma) only if they send DNA results.
 - 2026-12-12: Gordon sent Lisa (Canberra, Raffaello) a visit request for Tue 15 Dec around midday, with the DNA questions.
 - 2026-12-12: Gordon sent Jane (Wangaratta spoodles) a visit request for 16 or 17 Dec with the DNA questions. Other breeders wait until the Tallangatta plan is firm.
+- 2026-12-12: Fernando (bordoodles, Pymble) replied: pups 10-15 kg, parents untested but healthy, will hold a pup. Gordon keeps the visit (family litter, not a breeder).
