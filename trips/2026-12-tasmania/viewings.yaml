@@ -14,7 +14,7 @@ updated: 2026-12-12
 plans:
   a: { name: "Stay in Tallangatta to the 18th", summary: "Chiltern on the 16th, Wangaratta on the 17th, Thomastown on the way to the airport on the 18th. No Melbourne hotel." }
   b: { name: "Melbourne night on the 17th", summary: "Chiltern and Wangaratta together on the 16th. Leave Milky and drive down on the 17th, Thomastown on the way. Melbourne litters on the 18th, then the airport. Needs a hotel on the 17th." }
-chosen_plan: null
+chosen_plan: a                # Gordon, 2026-12-12 11:17
 
 # size_fit: ok (ad states 10-20 kg) | over | under | ask
 viewings:
@@ -198,7 +198,7 @@ viewings:
     dna: null
     price_aud: 1800
     ready: now
-    leg: Melbourne, plan B only
+    leg: "Melbourne; fallback only (plan A chosen), could be seen on 26 Dec after landing"
     detour: "about 50 min south-east of the airport"
     slot: null
     slot_b: { date: 2026-12-18, time: "morning" }
@@ -222,7 +222,7 @@ viewings:
     dna: true
     price_aud: 2900
     ready: now
-    leg: Melbourne, plan B only
+    leg: "Melbourne; fallback only (plan A chosen), could be seen on 26 Dec after landing"
     detour: "eastern Melbourne, about 45 min from the airport"
     caution: "ad text almost identical to another seller's (#2, Langwarrin South): ask for the DNA reports and microchip numbers, meet the mother"
     slot: null
