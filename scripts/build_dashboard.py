@@ -74,6 +74,14 @@ def load() -> tuple[list[dict], list[str]]:
     return trips, errors
 
 
+def options(b: dict) -> str:
+    ops = b.get("options") or []
+    if not ops:
+        return ""
+    items = "".join(f'<li><a href="{esc(o["url"])}"><b>{esc(o["name"])}</b></a><span>{esc(o.get("how"))}</span></li>' for o in ops)
+    return f'<ol class="opts">{items}</ol>'
+
+
 def link(breeder) -> str:
     b = str(breeder or "")
     if b.startswith("gumtree-"):
@@ -186,7 +194,7 @@ def render_trip(t: dict) -> str:
         for d in t.get("days", []))
     books = "".join(
         f'<tr><td><span class="pill {esc(b["status"])}">{esc(STATUS_LABEL.get(b["status"], b["status"]))}</span></td>'
-        f'<td>{esc(b["what"])}{"<p class=adv>" + esc(b["advice"]) + "</p>" if b.get("advice") else ""}</td>'
+        f'<td>{esc(b["what"])}{"<p class=adv>" + esc(b["advice"]) + "</p>" if b.get("advice") else ""}{options(b)}</td>'
         f'<td>{esc((b.get("booked_by") or "nobody yet").capitalize())}</td></tr>' for b in t.get("bookings", []))
     stays = "".join(
         f'<tr><td>{esc(day_label(s.get("from")))} to {esc(day_label(s.get("to")))}</td>'
@@ -236,6 +244,7 @@ thead th{font-size:13px;color:var(--mut);font-weight:600}
 .days .w{font-size:13px;color:var(--mut);font-weight:500}.days p{margin:4px 0 0;color:var(--mut)}.days .m{font-weight:700;color:var(--red);white-space:nowrap}
 .pill{display:inline-block;padding:2px 10px;border:2px solid var(--ink);font-size:13px;font-weight:700;white-space:nowrap}
 .pill.to_book,.pill.to_confirm{background:var(--red);border-color:var(--red);color:#fff}
+.opts{margin:10px 0 0;padding-left:20px;display:grid;gap:8px}.opts span{display:block;color:var(--mut);font-size:15px}
 .adv{margin:6px 0 0;color:var(--mut);font-size:15px}.empty{padding:16px;background:var(--soft)}
 .pups{background:light-dark(#fff1e4,#24170f);border-top:4px solid var(--ink)}.pups h2{border:0;padding:0;font-size:32px;font-stretch:112%;font-weight:800}
 .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin:20px 0 28px}

@@ -100,6 +100,10 @@ bookings:
     status: to_book
     booked_by: null
     source: null
+    options:
+      - { name: "Melbourne Airport Value car park (official, on-airport)", url: "https://melbourneairport.com.au/parking-product/value-parking", how: "Outdoor. Free bus every 15 min, 24 h, to the T4 stop, then a short walk to T3. Flat daily rate, cheaper booked online. Price for your times: book at parking.melbourneairport.com.au" }
+      - { name: "Melbourne Airport terminal car park (official)", url: "https://parking.melbourneairport.com.au/en/search-results/", how: "Undercover, walk straight to T3, no bus. Dearest of the three; worth it at 20:00 with bags if the gap is small" }
+      - { name: "Andrews Airport Parking, Westmeadows (off-airport)", url: "https://www.andrewsairportpark.com.au/melbourne/long-term-airport-parking", how: "About 5 km away, on-demand shuttle about 6 min, open 24 h. About $120 outdoor or $165 undercover for 8 days (their site, 12 Dec; prices move)" }
     advice: "Book online before you leave home: it is much cheaper than the gate rate, and Christmas week fills. Value car parks are the cheapest on-airport choice, with a free bus every 15 minutes, 24 hours, to the T4 stop and a short walk to T3. A terminal car park is a walk to T3 and costs more, but saves the bus at 20:00 with bags and again on the way out. Off-airport compared: Andrews Airport Parking, Westmeadows (5 km away, on-demand shuttle about 6 min, open 24 h) quotes about $120 outdoor or $165 undercover for 8 days, prices dynamic (checked 2026-12-12). Check the official Value price for your exact times at parking.melbourneairport.com.au: if it is within about $20 of Andrews, take Value (no third party, bus every 15 min)."
 
 open:
