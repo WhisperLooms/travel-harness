@@ -13,3 +13,4 @@ Dated events, newest last.
 - 2026-12-12: Gordon sent the Goulburn mini groodle seller an availability and DNA request (Tue 15 likely, Sun 13 possible).
 - 2026-12-12: Gordon: Goulburn litters are the main viewings on Tue 15 Dec; Canberra is a long shot (optional).
 - 2026-12-12: Gordon sent Brent and Emma (Goulburn teddy bear groodles) an availability, DNA and parent-photo request.
+- 2026-12-12: Chiltern (Charna): cream girl available; parents untested, grandparents reportedly tested. Asked for Wed 16 Dec around 10:00.

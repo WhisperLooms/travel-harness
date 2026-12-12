@@ -108,7 +108,7 @@ viewings:
     waiting_on: seller
   - breeder: gumtree-1346127313
     photo_shows: { sex: unknown, note: "two pups, not labelled" }   # cover photo, checked by Claude 2026-12-12
-    girls_in_photos: "Sexes not identified in the ad"
+    girls_in_photos: "Seller (Charna): the cream/caramel pup is a girl and still available (12 Dec); a chocolate girl with white socks was mentioned earlier; the little chocolate-and-tan pup is a boy"
     photos:
       - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/4528a8c7-2d62-4f22-bfb4-eb923a71be4e.jpg
       - https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/bf5f0ab4-f745-4c79-8b3f-28afb0050601.jpg
@@ -126,12 +126,13 @@ viewings:
     ready: now
     leg: from Tallangatta
     detour: "about 50 min from Tallangatta"
-    slot: { date: 2026-12-16, time: "morning" }
+    slot: { date: 2026-12-16, time: "around 10:00 (asked)" }
     slot_b: { date: 2026-12-16, time: "morning" }
     pickup_on_way_home: "near the Hume"
-    status: message_drafted
+    status: message_sent
     message: messages/2026-12-12-gumtree-1346127313.md
     waiting_on: gordon
+    note: "Gordon has been messaging Charna since 9 Dec. Parents Evie and Harry not DNA tested; Charna says their parents were tested and clear. PRA-prcd runs in both cockers and poodles, so a cross does not rule it out: ask for the grandparents' reports."
   - breeder: gumtree-1343988379
     photo_shows: { sex: girl, photo: 1, note: 'labelled "GIRL 3"' }   # cover photo, checked by Claude 2026-12-12
     girls_in_photos: "3 girls (photos 1, 4, 5: Girl 3, Girl 1, Girl 2); photos 2 and 3 are boys"
