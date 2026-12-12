@@ -173,7 +173,7 @@ def render_viewings(v) -> str:
 <div class="info"><p class="when">{esc(when)}</p><h3>{esc(x.get('name') + ', ' if x.get('name') else '')}{esc(x.get('breed'))}</h3>
 <p class="town">{esc(x.get('town'))} · ${esc(f"{x['price_aud']:,}" if x.get('price_aud') else '?')} · {esc(ready_txt)}</p>
 <div class="chips">{chips}</div><p class="det">{esc(x.get('detour'))}. Pickup: {esc(x.get('pickup_on_way_home'))}.</p>
-{'<p class="caution">' + esc(x['caution']) + '</p>' if x.get('caution') else ''}
+{'<p class="det"><b>Meet at:</b> ' + esc(x['meet_at']) + '</p>' if x.get('meet_at') else ''}{'<p class="caution">' + esc(x['caution']) + '</p>' if x.get('caution') else ''}
 {photo_links(x)}
 <p class="foot"><span class="stage">{esc(STAGE.get(x.get('status'), x.get('status')))}</span>{link(x.get('breeder'))}</p></div></article>"""
     return f"""<section class="pups"><div class="band">
