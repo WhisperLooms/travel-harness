@@ -72,10 +72,11 @@ viewings:
     slot: { date: 2026-12-15, time: "around 10:30" }
     slot_b: { date: 2026-12-15, time: "around 10:30", optional: true }
     pickup_on_way_home: "on the Hume"
-    status: message_sent
+    status: declined
     message: messages/2026-12-12-gumtree-1345698316.md
-    waiting_on: seller
+    waiting_on: nobody
     caution: "seller's Gumtree reviews are mixed (recent 2-star: buyer given a different dog from the one agreed). BIN and 6 chip numbers are in the ad: check them on the NSW Pet Registry and ask which chip is which girl, meet mum, scan the chip at pickup, no deposit before meeting"
+    outcome: "2026-12-12: Lucy replied the parents are not DNA tested. Gordon: not viewing; untested parents are a dealbreaker."
   - breeder: gumtree-1346084056
     photo_shows: { sex: likely_girl, photo: 2, note: 'named "Heidi" in pink; the ad never states sex' }   # cover photo, checked by Claude 2026-12-12
     caution: "same ad template and BIN as a Crookwell ad that gives a different club number (PPDBA 046 against 078): ask which is right"

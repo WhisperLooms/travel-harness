@@ -16,3 +16,4 @@ Dated events, newest last.
 - 2026-12-12: Chiltern (Charna): cream girl available; parents untested, grandparents reportedly tested. Asked for Wed 16 Dec around 10:00.
 - 2026-12-12 12:42: Gordon asked Charna for a visit on 16 or 17 Dec, photos of Evie and Harry and their parents' DNA results.
 - 2026-12-12 12:47: Chiltern cream girl sold (Charna). Chiltern removed from the plan.
+- 2026-12-12: Lucy (Goulburn mini groodles): parents not DNA tested. Gordon declined. Rule from Gordon: only breeders whose parent dogs are DNA tested.
