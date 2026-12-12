@@ -103,7 +103,7 @@ bookings:
     advice: "Entry is booked from 19:30 and you meet Ian and Hilary at T3 by 20:20: allow 10 to 20 min for the bus. Landing 12:40 on the 26th leaves time before the 14:00 exit; extend online after entry if the flight is late."
 
 open:
-  - { id: puppy-messages, ask: "Send the six viewing messages on Gumtree (drafts in messages/), and tell Claude the replies.", waiting_on: gordon, urgent: true }
+  - { id: puppy-messages, ask: "Five sellers messaged on 12 Dec (Gordon NSW, Goulburn teddy bears, Canberra, Wangaratta; Goulburn minis declined). Melbourne-area messages (Thomastown and the fallbacks) wait until the Tallangatta plan is firm. Replies forward to the ventureharness Gmail.", waiting_on: gordon }
   - { id: puppy-list-copy, ask: "Copy oodle-puppy-shortlist.md from Downloads into the trip folder, so the original is kept.", waiting_on: gordon }
   - { id: airbnb-mail, ask: "Make it automatic: a Gmail filter in the personal Gmail that forwards mail from automated@airbnb.com to gordon@ventureharness.com (one forward done by hand on 12 Dec).", waiting_on: gordon }
   - { id: rental-pickup-day, ask: "Is the rental car collected on Sun 20 or Mon 21 Dec?", waiting_on: gordon, note: "ask Ian" }

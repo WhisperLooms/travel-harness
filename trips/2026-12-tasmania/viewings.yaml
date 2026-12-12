@@ -160,9 +160,9 @@ viewings:
     slot: { date: 2026-12-17, time: null }
     slot_b: { date: 2026-12-16, time: "afternoon" }
     pickup_on_way_home: "on the Hume"
-    status: message_drafted
+    status: message_sent
     message: messages/2026-12-12-gumtree-1343988379.md
-    waiting_on: gordon
+    waiting_on: seller
   - breeder: gumtree-1345614476
     photo_shows: { sex: girl, photo: 1, note: 'labelled "purple girl"' }   # cover photo, checked by Claude 2026-12-12
     caution: "breeder ID field repeats the PER source number; DNA testing is claimed in the title only: ask for the reports"
