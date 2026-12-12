@@ -1,0 +1,111 @@
+id: 2026-12-tasmania
+title: Tasmania for Christmas, with a puppy hunt on the way
+status: confirmed            # idea | planning | confirmed | under_way | done
+travellers: [gordon, maria]
+companions:
+  - { name: Ian and Hilary, role: "organised the Tasmania part; book flights, stays and the rental car" }
+  - { name: Katrina and Jake, role: "join in Hobart from 21 Dec" }
+vehicle: volvo               # vehicle-harness id
+pets:
+  milky: { arrangement: "stays with Elena and Drahos while we fly", with: Elena and Drahos, where: Tallangatta, from: 2026-12-18, until: 2026-12-26, source: gordon }
+  lani: { arrangement: "puppy to view on the way down (15 to 18 Dec) and collect on the way home (26 Dec on)", selection: "pet-harness selection/breeders.yaml" }
+start: 2026-12-13
+end: null                    # home to Tascott; depends on the return legs
+updated: 2026-12-12
+sources:
+  itinerary: { kind: document, title: "Gordon & Maria — Tasmania, 18–26 Dec 2026.pdf (from Ian)", drive: https://drive.google.com/file/d/11JzSXo9v5SsGz6-ty6BlhXMZZT2XDj_m/view }
+  plan: { kind: gordon, date: 2026-12-12, note: "Gordon's outline in the project thread" }
+drive_folder: https://drive.google.com/drive/folders/1536vgoJolGN-2rjAziFOu84q0rOF2Y2x
+
+# One row per day. Times are local (all of NSW, Victoria and Tasmania are on AEDT this trip).
+days:
+  - date: 2026-12-13
+    where: Tascott to Mollymook
+    plan: "Drive south with Milky (about 290 km, 3.5 to 4 h, via Sydney and the Princes Highway). Bordoodle viewing in Pymble about 9:00 to 9:45 (adds about 1 to 1.25 h with the visit). Airbnb check-in after 14:00. Visit Pia and Anders."
+    travel: drive
+  - date: 2026-12-14
+    where: Mollymook
+    plan: "With Pia and Anders."
+  - date: 2026-12-15
+    where: Mollymook to Tallangatta
+    plan: "Drive inland (about 520 km, 6 h, via Braidwood, Canberra and the Hume). Puppy viewing in Canberra around midday (Raffaello; parents DNA tested). Goulburn (Brent and Emma) instead only if they send DNA results; via Tarago adds about 1 h. Stay with Elena and Drahos."
+    travel: drive
+  - date: 2026-12-16
+    where: Tallangatta, and puppy viewings
+    plan: "Free day in Tallangatta (the Chiltern pup has been sold)."
+  - date: 2026-12-17
+    where: Tallangatta, and puppy viewings
+    plan: "Puppy viewing at Wangaratta (or on the way on the 18th). Decide on the puppy and agree the pickup date with the owner."
+  - date: 2026-12-18
+    where: Tallangatta to Melbourne Airport, fly to Launceston
+    plan: "Leave Milky with the minders. Leave Tallangatta by about 12:00 if viewing at Thomastown (16:00 to 17:30, 20 min from the airport), otherwise by 14:00 (about 310 km, 3.5 h). Park at Value North (booked, entry from 19:30; QR code in the email), bus to T4 and walk to T3. Meet Ian and Hilary at T3 by 20:20. VA1380 21:20, arrive Launceston 22:30. Taxi or Uber to the townhouse, about 15 min."
+    travel: [drive, fly]
+  - { date: 2026-12-19, where: Launceston, plan: "Launceston." }
+  - { date: 2026-12-20, where: Launceston, plan: "Ian collects the rental car (Mitsubishi Outlander) at Launceston Airport, 09:30. The itinerary's layout puts this on Sun 20 or Mon 21 Dec: check with Ian." }
+  - date: 2026-12-21
+    where: Launceston to Hobart
+    plan: "Check out 10:00, drive to Hobart (about 2.5 h). Katrina and Jake join."
+    travel: drive
+  - { date: 2026-12-22, where: Hobart, plan: "Hobart." }
+  - date: 2026-12-23
+    where: Hobart to Bicheno
+    plan: "Check out 10:00, drive to Bicheno (about 2.5 h). Waterfront house with a sauna."
+    travel: drive
+  - { date: 2026-12-24, where: Bicheno, plan: "Bicheno." }
+  - date: 2026-12-25
+    where: Bicheno to Four Mile Creek
+    plan: "Check out 10:00. Christmas night with Jake's sister Chloe at Four Mile Creek."
+    travel: drive
+  - date: 2026-12-26
+    where: Four Mile Creek to Melbourne Airport to Tallangatta
+    plan: "Leave 07:30 for Launceston Airport (about 1 h 40 min). Ian returns the car 09:30. VA1367 11:30, arrive Melbourne T3 12:40. Bus back to Value North (exit booked by 14:00), collect the car and drive to Tallangatta (about 3.5 h) for Milky and, if chosen, the puppy."
+    travel: [drive, fly, drive]
+  - date: null
+    where: Tallangatta
+    plan: "One or two nights with Elena and Drahos; collect Milky. Pick up the puppy 27 to 29 Dec (Wangaratta, Canberra and Goulburn are on or near the Hume home)."
+  - date: null
+    where: Tallangatta to Tascott
+    plan: "About 680 km, 7.5 h on the Hume and M1. One long day or two with an overnight stop: to decide."
+    travel: drive
+
+stays:
+  - { from: 2026-12-13, to: 2026-12-15, place: Mollymook Beach, kind: airbnb, booked_by: gordon, status: booked, confirmation: "email 1a2678e29f14d99e (gordon@ventureharness.com)", note: "check in after 14:00 Sun 13 (self check-in, lockbox), out by 10:00 Tue 15; 2 adults and 1 pet; host Stephen" }
+  - { from: 2026-12-15, to: 2026-12-18, place: Tallangatta, kind: friends, host: Elena and Drahos, status: arranged }
+  - { from: 2026-12-18, to: 2026-12-21, place: Launceston, kind: airbnb, name: townhouse in the city centre, booked_by: ian, status: booked, confirmation: itinerary }
+  - { from: 2026-12-21, to: 2026-12-23, place: Hobart (Lenah Valley), kind: airbnb, booked_by: ian, status: booked, confirmation: itinerary }
+  - { from: 2026-12-23, to: 2026-12-25, place: Bicheno, kind: airbnb, name: Wave Song, booked_by: ian, status: booked, confirmation: itinerary }
+  - { from: 2026-12-25, to: 2026-12-26, place: Four Mile Creek, kind: friends, host: Chloe (Jake's sister), status: arranged }
+  - { from: 2026-12-26, to: null, place: Tallangatta, kind: friends, host: Elena and Drahos, status: to_confirm, note: "one or two nights" }
+
+# Bookings: what is held, by whom, and where the confirmation lives. References and eTicket
+# numbers stay in the source document or email, never in this file.
+bookings:
+  - id: flight-out
+    what: "Virgin Australia VA1380, Melbourne T3 21:20 to Launceston 22:30, Fri 18 Dec. Seats 18C and 18D. One checked bag each; drop bags 60 min before."
+    status: booked
+    booked_by: ian
+    source: itinerary
+  - id: flight-back
+    what: "Virgin Australia VA1367, Launceston 11:30 to Melbourne T3 12:40, Sat 26 Dec. Seats 21C and 21D."
+    status: booked
+    booked_by: ian
+    source: itinerary
+  - id: rental-car-tas
+    what: "Mitsubishi Outlander from Launceston Airport, returned there 26 Dec 09:30"
+    status: booked
+    booked_by: ian
+    source: itinerary
+  - id: airport-parking-mel
+    what: "Melbourne Airport Value North car park for the Volvo: in Fri 18 Dec 19:30, out Sat 26 Dec 14:00. $120 inc GST, paid. Scan the QR code in the email to enter and exit; free bus every 15 min to T4, short walk to T3. Amend or cancel up to 2 h before entry."
+    status: booked
+    booked_by: gordon
+    source: "email 1a267b9220c33e27 (gordon@ventureharness.com, 12 Dec 2026): booking reference, QR code and wallet pass are there"
+    advice: "Entry is booked from 19:30 and you meet Ian and Hilary at T3 by 20:20: allow 10 to 20 min for the bus. Landing 12:40 on the 26th leaves time before the 14:00 exit; extend online after entry if the flight is late."
+
+open:
+  - { id: puppy-messages, ask: "Five sellers messaged on 12 Dec (Gordon NSW, Goulburn teddy bears, Canberra, Wangaratta; Goulburn minis declined). Melbourne-area messages (Thomastown and the fallbacks) wait until the Tallangatta plan is firm. Replies forward to the ventureharness Gmail.", waiting_on: gordon }
+  - { id: puppy-list-copy, ask: "Copy oodle-puppy-shortlist.md from Downloads into the trip folder, so the original is kept.", waiting_on: gordon }
+  - { id: airbnb-mail, ask: "Make it automatic: a Gmail filter in the personal Gmail that forwards mail from automated@airbnb.com to gordon@ventureharness.com (one forward done by hand on 12 Dec).", waiting_on: gordon }
+  - { id: rental-pickup-day, ask: "Is the rental car collected on Sun 20 or Mon 21 Dec?", waiting_on: gordon, note: "ask Ian" }
+  - { id: return-legs, ask: "Return is open: one or two nights at Tallangatta, puppy pickup 27 to 29 Dec, then home. Overnight stop on the way home, or one long day?", waiting_on: gordon }
+  - { id: volvo-check, ask: "Volvo pre-trip check (vehicle-harness vehicles/volvo/checks/2026-12-tasmania.md). No ferry now: the car is parked at the airport.", waiting_on: gordon }

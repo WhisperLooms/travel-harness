@@ -1,0 +1,1 @@
+../../../harness-shared/claude-registry/commands/b6merge.md

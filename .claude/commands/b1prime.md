@@ -1,0 +1,1 @@
+../../../harness-shared/claude-registry/commands/b1prime.md

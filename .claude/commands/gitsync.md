@@ -1,0 +1,1 @@
+../../../harness-shared/claude-registry/commands/gitsync.md

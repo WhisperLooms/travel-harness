@@ -1,0 +1,20 @@
+# Read by the orchestrator in health-harness (DR-P007 there) and, later, by Maria's harness.
+# One row per trip that has not ended. travel_days lets the health side plan around driving and flying.
+updated: 2026-12-12
+trips:
+  - id: 2026-12-tasmania
+    title: Tasmania for Christmas, with a puppy hunt on the way
+    start: 2026-12-13
+    end: null
+    status: confirmed
+    away_from_home: true
+    travel_days:
+      - { date: 2026-12-13, modes: [drive], hours: 4 }
+      - { date: 2026-12-15, modes: [drive], hours: 6 }
+      - { date: 2026-12-18, modes: [drive, fly], hours: 5 }
+      - { date: 2026-12-21, modes: [drive], hours: 2.5 }
+      - { date: 2026-12-23, modes: [drive], hours: 2.5 }
+      - { date: 2026-12-26, modes: [drive, fly, drive], hours: 7 }
+    pets_away: [milky]
+    vehicle: volvo
+    open_items: 8

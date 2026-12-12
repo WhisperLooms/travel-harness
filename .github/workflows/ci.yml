@@ -1,0 +1,20 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pyyaml
+      - name: Every YAML file parses
+        run: python -c "import yaml,glob;[yaml.safe_load(open(f)) for f in glob.glob('**/*.yaml',recursive=True)]"
+      - name: Trip files are valid
+        run: python scripts/build_dashboard.py --check
+      - name: The committed dashboard matches a fresh build
+        run: python scripts/build_dashboard.py && git diff --exit-code dashboard/index.html
+      - name: The committed trip map matches a fresh build
+        run: python scripts/build_map.py && git diff --exit-code dashboard/map/index.html
+      - name: No media or documents tracked
+        run: "! git ls-files | grep -Ei '\\.(mp4|mov|mp3|wav|m4a|pdf|docx|xlsx|png|jpe?g|heic)$'"

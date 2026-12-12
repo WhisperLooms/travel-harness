@@ -1,0 +1,7 @@
+{
+  "slug": "fbfe50fc-bff3-4954-816f-9fdca445ad53",
+  "url": "https://claude.ai/artifact/Y7oLTgQkMgCP1mZqLxbic2",
+  "title": "Trip map",
+  "built_by": "scripts/build_map.py",
+  "files": "index.html plus photos/<breeder>-<n>.jpg (the cover photo each viewing names in photo_shows; not in git)"
+}

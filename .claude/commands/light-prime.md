@@ -1,0 +1,1 @@
+../../../harness-shared/claude-registry/commands/light-prime.md

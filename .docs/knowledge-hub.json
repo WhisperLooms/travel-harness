@@ -1,0 +1,19 @@
+{
+  "drive": {
+    "owner": "Gordon's shared drive (the folders Gordon linked on 2026-12-12)",
+    "access": "the claude.ai Google Drive connector in cloud sessions; on the Macs, the gws gordon profile. Never the whisperlooms gws profile",
+    "root": "https://drive.google.com/drive/folders/1uxxiICXAKrL4YuKbh7jVWv__IMCQS2ue",
+    "folders": {
+      "2612_Tascott-Tasmania": {
+        "url": "https://drive.google.com/drive/folders/1536vgoJolGN-2rjAziFOu84q0rOF2Y2x",
+        "trip": "2026-12-tasmania",
+        "holds": "itinerary, confirmations, the puppy list, receipts for this trip"
+      }
+    },
+    "convention": "one folder per trip under the root, named YYMM_From-To",
+    "open": [
+      "Ian's itinerary PDF sits in the root folder, not the trip folder; Gordon may move it (the connector cannot move files it did not create)",
+      "Airbnb confirmations forward to accounts@ventureharness.com, which the claude.ai Gmail connector does not read"
+    ]
+  }
+}
