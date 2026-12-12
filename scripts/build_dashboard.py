@@ -132,7 +132,7 @@ def photo_links(x: dict) -> str:
 def render_viewings(v) -> str:
     if v is None:
         return ""
-    vs = v.get("viewings", []) or []
+    vs = [x for x in v.get("viewings", []) or [] if x.get("status") != "declined"]
     if not vs:
         return ('<section class="pups band"><h2>Puppy viewings</h2><p class="empty">No viewings yet. They are scheduled '
                 'here once the puppy list is in the trip folder.</p></section>')

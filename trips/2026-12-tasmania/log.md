@@ -15,3 +15,4 @@ Dated events, newest last.
 - 2026-12-12: Gordon sent Brent and Emma (Goulburn teddy bear groodles) an availability, DNA and parent-photo request.
 - 2026-12-12: Chiltern (Charna): cream girl available; parents untested, grandparents reportedly tested. Asked for Wed 16 Dec around 10:00.
 - 2026-12-12 12:42: Gordon asked Charna for a visit on 16 or 17 Dec, photos of Evie and Harry and their parents' DNA results.
+- 2026-12-12 12:47: Chiltern cream girl sold (Charna). Chiltern removed from the plan.

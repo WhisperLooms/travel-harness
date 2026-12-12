@@ -58,6 +58,8 @@ def data(trip_id: str) -> dict:
     chosen = v.get("chosen_plan", "a")
     pups = []
     for x in v.get("viewings", []) or []:
+        if x.get("status") == "declined":
+            continue
         pid = m["viewings"].get(x["breeder"])
         if not pid:
             raise SystemExit(f"map.yaml: no place for viewing {x['breeder']}")

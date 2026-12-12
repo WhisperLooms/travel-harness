@@ -12,8 +12,8 @@ updated: 2026-12-12
 
 # Two ways to run the 16th to 18th; the flight is Fri 18 Dec 21:20 either way (Ian's itinerary).
 plans:
-  a: { name: "Stay in Tallangatta to the 18th", summary: "Chiltern on the 16th, Wangaratta on the 17th, Thomastown on the way to the airport on the 18th. No Melbourne hotel." }
-  b: { name: "Melbourne night on the 17th", summary: "Chiltern and Wangaratta together on the 16th. Leave Milky and drive down on the 17th, Thomastown on the way. Melbourne litters on the 18th, then the airport. Needs a hotel on the 17th." }
+  a: { name: "Stay in Tallangatta to the 18th", summary: "Goulburn on the 15th, Wangaratta on the 16th or 17th, Thomastown on the way to the airport on the 18th. No Melbourne hotel. (Chiltern pup sold.)" }
+  b: { name: "Melbourne night on the 17th", summary: "Wangaratta on the 16th. Leave Milky and drive down on the 17th, Thomastown on the way. Melbourne litters on the 18th, then the airport. Needs a hotel on the 17th." }
 chosen_plan: a                # Gordon, 2026-12-12 11:17
 
 # size_fit: ok (ad states 10-20 kg) | over | under | ask
@@ -129,10 +129,11 @@ viewings:
     slot: { date: 2026-12-16, time: "16 or 17 Dec (asked)" }
     slot_b: { date: 2026-12-16, time: "morning" }
     pickup_on_way_home: "near the Hume"
-    status: message_sent
+    status: declined
     message: messages/2026-12-12-gumtree-1346127313.md
-    waiting_on: gordon
+    waiting_on: nobody
     note: "Gordon has been messaging Charna since 9 Dec. Parents Evie and Harry not DNA tested; Charna says their parents were tested and clear. PRA-prcd runs in both cockers and poodles, so a cross does not rule it out: ask for the grandparents' reports."
+    outcome: "2026-12-12 12:47: Charna says the cream girl has been sold. Removed from the plan (Gordon)."
   - breeder: gumtree-1343988379
     photo_shows: { sex: girl, photo: 1, note: 'labelled "GIRL 3"' }   # cover photo, checked by Claude 2026-12-12
     girls_in_photos: "3 girls (photos 1, 4, 5: Girl 3, Girl 1, Girl 2); photos 2 and 3 are boys"

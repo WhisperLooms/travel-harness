@@ -52,7 +52,6 @@ legs:
   - { date: 2026-12-13, mode: drive, path: [tascott, sydney, nowra, mollymook] }
   - { date: 2026-12-15, mode: drive, path: [mollymook, braidwood, goulburn, yass, gundagai, albury, tallangatta] }
   - { date: 2026-12-15, mode: drive, optional: true, path: [goulburn, canberra, yass], note: "Canberra: long shot" }
-  - { date: 2026-12-16, mode: drive, path: [tallangatta, chiltern, tallangatta] }
   - { date: 2026-12-17, mode: drive, path: [tallangatta, wangaratta, tallangatta] }
   - { date: 2026-12-18, mode: drive, path: [tallangatta, albury, wangaratta, seymour, thomastown, mel-airport] }
   - { date: 2026-12-18, mode: fly, path: [mel-airport, launceston] }
@@ -66,6 +65,7 @@ legs:
 
 # Places a day happens at when it has no leg of its own.
 day_places:
+  2026-12-16: [tallangatta]
   2026-12-14: [mollymook]
   2026-12-19: [launceston]
   2026-12-20: [launceston, lst-airport]
