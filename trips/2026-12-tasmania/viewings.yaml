@@ -39,8 +39,8 @@ viewings:
     ready: 2026-12-20
     best_fit: true
     leg: Mollymook to Tallangatta
-    detour: "on the route via Braidwood and Canberra"
-    slot: { date: 2026-12-15, time: "around 12:00" }
+    detour: "long shot: from Goulburn via Canberra to Yass adds about 1 h"
+    slot: { date: 2026-12-15, time: "around 12:00, long shot", optional: true }
     slot_b: { date: 2026-12-15, time: "around 12:00" }
     pickup_on_way_home: "Canberra is about 40 min off the Hume at Yass"
     status: message_drafted
@@ -68,8 +68,8 @@ viewings:
     price_aud: 2000
     ready: now
     leg: Mollymook to Tallangatta
-    detour: "only via Tarago and Goulburn; adds about 1 h"
-    slot: { date: 2026-12-15, time: "around 10:30", optional: true }
+    detour: "main stop on the 15th, via Braidwood and Tarago"
+    slot: { date: 2026-12-15, time: "around 10:30" }
     slot_b: { date: 2026-12-15, time: "around 10:30", optional: true }
     pickup_on_way_home: "on the Hume"
     status: message_sent
@@ -100,7 +100,7 @@ viewings:
     ready: now
     leg: Mollymook to Tallangatta
     detour: "same Goulburn stop"
-    slot: { date: 2026-12-15, time: "around 10:30", optional: true }
+    slot: { date: 2026-12-15, time: "around 11:30" }
     slot_b: { date: 2026-12-15, time: "around 10:30", optional: true }
     pickup_on_way_home: "on the Hume"
     status: message_drafted
