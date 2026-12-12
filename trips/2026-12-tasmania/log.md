@@ -9,3 +9,4 @@ Dated events, newest last.
 - 2026-12-12: Gordon chose plan A: stay in Tallangatta to the 18th (Canberra 15, Chiltern 16, Wangaratta 17, Thomastown 18 on the way to the airport). No Melbourne hotel.
 
 - 2026-12-12: Gordon booked Melbourne Airport parking (Value North, 18 Dec 19:30 to 26 Dec 14:00, $120 paid; email 1a267b9220c33e27). Booking parking from the 18th settles the flight date: Fri 18 Dec, as in Ian's itinerary.
+- 2026-12-12: Gordon sent the Gordon NSW bordoodle seller a viewing request for Sun 13 Dec, 9 to 11 am.

@@ -268,6 +268,6 @@ viewings:
     slot: { date: 2026-12-13, time: "morning, about 9 to 11 (asked)", optional: true }
     slot_b: { date: 2026-12-13, time: null, optional: true }
     pickup_on_way_home: "yes: Gordon is on the Sydney leg home to Tascott (about 50 min from home)"
-    status: message_drafted
+    status: message_sent
     message: messages/2026-12-12-gumtree-1345828313.md
-    waiting_on: gordon
+    waiting_on: seller
