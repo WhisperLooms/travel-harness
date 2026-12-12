@@ -53,4 +53,14 @@
 
 ---
 
+## DR-T006: A separate trip map, drawn from the trip files
+
+- **Date**: 2026-12-12
+- **Status**: Accepted (Gordon asked for it in the project thread)
+- **Decision**: Each trip can have a map page, built by `scripts/build_map.py` from `map.yaml` (places with approximate town-centre coordinates, legs in travel order, and which stay and viewing sits where) plus `trip.yaml` and `viewings.yaml`. The coastline is Natural Earth 1:50m land (public domain), cut to the trip's area and kept in `dashboard/map/coast.json`. Puppy pins show the cover photo named in `photo_shows` on hover or tap.
+- **Why drawn, not map tiles**: the artifact page cannot load images from other hosts, so street-map tiles would not show. A drawn coastline loads everywhere and keeps the page small.
+- **Consequences**: coordinates are for drawing only; addresses never go in `map.yaml`. A new place on a trip needs a row in `map.yaml` before the map builds.
+
+---
+
 *(c) 2026 WhisperLooms Pty Ltd. Licensed to Harness Impact Pty Ltd.*

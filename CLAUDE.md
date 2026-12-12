@@ -30,6 +30,7 @@ our health at home.
 | **Trips** | `trips/<YYYY-MM-slug>/` | `trip.yaml` (days, stays, bookings, open items), `checklist.md`, `log.md`, `viewings.yaml` when a trip carries visits to arrange, `messages/` (drafts) |
 | **Upcoming** | `upcoming.yaml` | One row per trip not yet ended, with its travel days. The orchestrator reads this |
 | **Trip dashboard** | `dashboard/` | Built by `scripts/build_dashboard.py` from the trip files; published at the address in `dashboard/artifact.json` |
+| **Trip map** | `dashboard/map/` | Built by `scripts/build_map.py` from `trips/<id>/map.yaml` (places and legs), `trip.yaml` and `viewings.yaml`; published at the address in `dashboard/map/artifact.json` with the puppy cover photos as its own files |
 | **Templates** | `templates/` | A blank `trip.yaml` for a new trip |
 | **Commands** | `.claude/commands/tr-*.md` | Built: `/tr-status`. To build through the b-loop (PRD §7): `/tr-new`, `/tr-plan`, `/tr-book`, `/tr-draft`, `/tr-viewings` |
 | **Decisions and plans** | `docs/` | `DR-Travel.md` (DR-T001 onward), the PRD |
@@ -49,7 +50,7 @@ our health at home.
   breeders and the puppy choice: `pet-harness` (`selection/`). Health and the travel routine:
   `health-harness` (`/hh-travel`). This repo records travel days and points to those files.
 - **No medical detail here.** A trip records driving and flying days; health-harness turns them into its routine.
-- **Keep the dashboard current.** After any change to a trip, run `python3 scripts/build_dashboard.py`
+- **Keep the dashboard current.** After any change to a trip, run `python3 scripts/build_dashboard.py` (and `scripts/build_map.py` when days, stays or viewings change)
   and republish the dashboard at the same address (`dashboard/artifact.json`). Say in one line whether it changed.
 - **Written for two.** Plans and messages say who does what (Gordon, Maria, both). Nothing assumes one user.
 - **Originals live in Drive, never in Git.** Itineraries, tickets, receipts and photos stay in the trip's
@@ -97,6 +98,7 @@ Shared build loop, linked (resolves where `harness-shared` sits beside this repo
 | Puppy viewings on this trip | `trips/2026-12-tasmania/viewings.yaml`; breeders in `pet-harness/selection/` |
 | New trip | copy `templates/trip.yaml` to `trips/<YYYY-MM-place>/trip.yaml` |
 | Rebuild the dashboard | `python3 scripts/build_dashboard.py` (`--check` validates only) |
+| Rebuild the trip map | `python3 scripts/build_map.py` |
 
 ---
 

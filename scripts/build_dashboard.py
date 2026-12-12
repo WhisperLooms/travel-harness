@@ -300,7 +300,7 @@ def build(trips: list[dict]) -> str:
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
 <style>{CSS}</style><script>{LABEL_JS}</script></head><body>
 {body}
-<footer class="band">Built from travel-harness trip files by scripts/build_dashboard.py. Booking references stay in the source documents.</footer>
+<footer class="band"><a href="https://claude.ai/artifact/Y7oLTgQkMgCP1mZqLxbic2">Open the trip map</a>. Built from travel-harness trip files by scripts/build_dashboard.py. Booking references stay in the source documents.</footer>
 </body></html>
 """
 

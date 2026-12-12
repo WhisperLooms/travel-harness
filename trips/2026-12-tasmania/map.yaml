@@ -1,0 +1,73 @@
+# Places and legs for the trip map (scripts/build_map.py). Coordinates are approximate town
+# centres from a public map, for drawing only. Addresses never go here.
+places:
+  tascott:        { name: Tascott, kind: home, lat: -33.452, lon: 151.312, label: right }
+  sydney:         { name: Sydney, kind: via, lat: -33.87, lon: 151.0 }
+  nowra:          { name: Nowra, kind: via, lat: -34.88, lon: 150.6 }
+  mollymook:      { name: Mollymook, kind: stay, lat: -35.335, lon: 150.47, label: right }
+  braidwood:      { name: Braidwood, kind: via, lat: -35.44, lon: 149.8 }
+  canberra:       { name: Canberra, kind: viewing, lat: -35.28, lon: 149.13 }
+  goulburn:       { name: Goulburn, kind: viewing, lat: -34.75, lon: 149.72 }
+  yass:           { name: Yass, kind: via, lat: -34.84, lon: 148.91 }
+  gundagai:       { name: Gundagai, kind: via, lat: -35.07, lon: 148.1 }
+  albury:         { name: Albury, kind: via, lat: -36.08, lon: 146.92 }
+  tallangatta:    { name: Tallangatta, kind: stay, lat: -36.215, lon: 147.175, label: right }
+  chiltern:       { name: Chiltern, kind: viewing, lat: -36.15, lon: 146.61 }
+  wangaratta:     { name: Wangaratta, kind: viewing, lat: -36.355, lon: 146.32 }
+  seymour:        { name: Seymour, kind: via, lat: -37.03, lon: 145.14 }
+  thomastown:     { name: Thomastown, kind: viewing, lat: -37.68, lon: 145.01 }
+  mel-airport:    { name: Melbourne Airport, kind: airport, lat: -37.67, lon: 144.84, label: left }
+  endeavour-hills: { name: Endeavour Hills, kind: viewing, lat: -37.977, lon: 145.258 }
+  wantirna-south: { name: Wantirna South, kind: viewing, lat: -37.87, lon: 145.22 }
+  gordon-nsw:     { name: Gordon, kind: viewing, lat: -33.756, lon: 151.15 }
+  launceston:     { name: Launceston, kind: stay, lat: -41.44, lon: 147.14, label: left }
+  lst-airport:    { name: Launceston Airport, kind: via, lat: -41.545, lon: 147.21 }
+  hobart:         { name: Hobart, kind: stay, lat: -42.88, lon: 147.33, label: left }
+  bicheno:        { name: Bicheno, kind: stay, lat: -41.875, lon: 148.3, label: right }
+  four-mile-creek: { name: Four Mile Creek, kind: stay, lat: -41.56, lon: 148.29, label: right }
+
+# Which stay in trip.yaml sits at which place.
+stays:
+  Mollymook Beach: mollymook
+  Tallangatta: tallangatta
+  Launceston: launceston
+  Hobart (Lenah Valley): hobart
+  Bicheno: bicheno
+  Four Mile Creek: four-mile-creek
+
+# Which puppy viewing (viewings.yaml breeder id) is at which place.
+viewings:
+  gumtree-1346181079: canberra
+  gumtree-1345698316: goulburn
+  gumtree-1346084056: goulburn
+  gumtree-1346127313: chiltern
+  gumtree-1343988379: wangaratta
+  gumtree-1345614476: thomastown
+  gumtree-1345258523: endeavour-hills
+  gumtree-1346210425: wantirna-south
+  gumtree-1345828313: gordon-nsw
+
+# Legs in travel order. mode: drive | fly. optional: a side trip still to decide.
+legs:
+  - { date: 2026-12-13, mode: drive, path: [tascott, sydney, nowra, mollymook] }
+  - { date: 2026-12-15, mode: drive, path: [mollymook, braidwood, canberra, yass, gundagai, albury, tallangatta] }
+  - { date: 2026-12-15, mode: drive, optional: true, path: [braidwood, goulburn, yass] }
+  - { date: 2026-12-16, mode: drive, path: [tallangatta, chiltern, tallangatta] }
+  - { date: 2026-12-17, mode: drive, path: [tallangatta, wangaratta, tallangatta] }
+  - { date: 2026-12-18, mode: drive, path: [tallangatta, albury, wangaratta, seymour, thomastown, mel-airport] }
+  - { date: 2026-12-18, mode: fly, path: [mel-airport, launceston] }
+  - { date: 2026-12-21, mode: drive, path: [launceston, hobart] }
+  - { date: 2026-12-23, mode: drive, path: [hobart, bicheno] }
+  - { date: 2026-12-25, mode: drive, path: [bicheno, four-mile-creek] }
+  - { date: 2026-12-26, mode: drive, path: [four-mile-creek, lst-airport] }
+  - { date: 2026-12-26, mode: fly, path: [lst-airport, mel-airport] }
+  - { date: 2026-12-26, mode: drive, path: [mel-airport, seymour, wangaratta, albury, tallangatta] }
+  - { date: null, mode: drive, optional: true, path: [tallangatta, albury, gundagai, yass, goulburn, sydney, tascott], note: "Home; date open" }
+
+# Places a day happens at when it has no leg of its own.
+day_places:
+  2026-12-14: [mollymook]
+  2026-12-19: [launceston]
+  2026-12-20: [launceston, lst-airport]
+  2026-12-22: [hobart]
+  2026-12-24: [bicheno]
