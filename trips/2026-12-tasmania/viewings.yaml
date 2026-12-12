@@ -75,6 +75,7 @@ viewings:
     status: message_drafted
     message: messages/2026-12-12-gumtree-1345698316.md
     waiting_on: gordon
+    caution: "seller's Gumtree reviews are mixed (recent 2-star: buyer given a different dog from the one agreed). Check BIN and microchips on the NSW Pet Registry before visiting, meet mum, scan the chip at pickup, no deposit before meeting"
   - breeder: gumtree-1346084056
     photo_shows: { sex: likely_girl, photo: 2, note: 'named "Heidi" in pink; the ad never states sex' }   # cover photo, checked by Claude 2026-12-12
     caution: "same ad template and BIN as a Crookwell ad that gives a different club number (PPDBA 046 against 078): ask which is right"
